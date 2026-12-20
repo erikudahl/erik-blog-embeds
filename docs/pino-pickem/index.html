@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pino Pick'em Edge: weekly results, season analysis by confidence weight, and the math and simulation behind the picks.">
+<link rel="canonical" href="https://erik.blog/pino-pickem-edge/">
+<title>Pino Pick’em Edge</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="app.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<header class="hero">
+  <p class="eyebrow">NFL confidence pool</p>
+  <h1>Pino Pick’em Edge</h1>
+  <p class="intro">Submitted picks, confidence weights and final results for every published week, plus the season analysis and the math behind the model.</p>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Views">
+  <a href="?week=all" data-view="archive">Weekly archive</a>
+  <a href="?view=success" data-view="season">Season analysis</a>
+  <a href="?view=math" data-view="math">Under the hood: math &amp; simulation</a>
+</nav>
+
+<p id="status" role="status">Loading the public results…</p>
+
+<!-- ======================= WEEKLY ARCHIVE ======================= -->
+<section id="view-archive" class="view" hidden>
+  <div class="section-title"><h2>Weekly archive</h2><button id="refresh" type="button">Refresh results</button></div>
+  <nav id="weeks" class="weeks" aria-label="Published weeks"></nav>
+  <section aria-labelledby="selected-title" class="summary">
+    <div><h2 id="selected-title">Results</h2><p id="coverage"></p></div>
+    <dl id="metrics"></dl>
+  </section>
+  <section aria-labelledby="games-heading">
+    <h2 id="games-heading">Game log</h2>
+    <div class="controls">
+      <label>Search teams<input id="search" type="search" placeholder="Team name or abbreviation"></label>
+      <label>Result<select id="outcome"><option value="">All results</option><option>Correct</option><option>Incorrect</option><option>Tie</option><option>Pick unavailable</option></select></label>
+      <button type="button" id="clear" hidden>Clear filters</button>
+    </div>
+    <p id="count" class="muted" role="status"></p>
+    <div class="tablewrap" role="region" aria-labelledby="games-heading" tabindex="0">
+      <table id="gamelog"><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table>
+    </div>
+    <p class="muted small">Open “Show the math” on any game to see how that game scored and, for Week 15 games with published odds, the de-vig and expected-points math.</p>
+  </section>
+  <details class="method"><summary>How to read the results</summary>
+    <p>The archive shows matchups with a recorded final result. The latest week can grow as more finals reach the source. Picks that have not locked are never published here.</p>
+    <p>Each submitted card assigns a different confidence weight to every matchup. The maximum weight is 16. A correct pick earns its weight. Incorrect picks and tied games earn zero. Accuracy counts correct picks divided by correct plus incorrect picks. Ties and unavailable picks are excluded.</p>
+    <p>The snapshot date identifies when the corresponding result was recorded or reconciled.</p>
+  </details>
+</section>
+
+<!-- ======================= SEASON ANALYSIS ======================= -->
+<section id="view-season" class="view" hidden>
+  <div class="section-title"><h2>Season analysis</h2></div>
+  <p class="muted">Compare weekly results, accuracy at each confidence weight, and coverage across the recorded season.</p>
+  <section class="summary" aria-labelledby="season-totals-title">
+    <div><h2 id="season-totals-title">Season totals</h2><p id="season-coverage" class="muted"></p></div>
+    <dl id="season-metrics"></dl>
+  </section>
+
+  <section aria-labelledby="weight-title">
+    <h2 id="weight-title">Accuracy by confidence weight</h2>
+    <p class="muted">How often the pick carrying each weight was correct. Ties are shown but excluded from accuracy.</p>
+    <figure class="chart" id="weight-chart" aria-label="Accuracy by confidence weight chart"></figure>
+    <div class="tablewrap" tabindex="0"><table id="weight-table"><thead><tr>
+      <th scope="col">Weight</th><th scope="col">Correct</th><th scope="col">Incorrect</th><th scope="col">Ties</th><th scope="col">Record</th><th scope="col">Accuracy</th><th scope="col">Points earned</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section aria-labelledby="weekly-title">
+    <h2 id="weekly-title">Week by week: points vs. max possible</h2>
+    <p class="muted">Max possible is the sum of the weights on that week’s card, the score if every pick had won.</p>
+    <figure class="chart" id="weekly-chart" aria-label="Weekly points compared with max possible points"></figure>
+    <div class="tablewrap" tabindex="0"><table id="weekly-table"><thead><tr>
+      <th scope="col">Week</th><th scope="col">Finals</th><th scope="col">Record</th><th scope="col">Accuracy</th><th scope="col">Points</th><th scope="col">Max possible</th><th scope="col">Captured</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section aria-labelledby="cum-title">
+    <h2 id="cum-title">Cumulative accuracy and points</h2>
+    <figure class="chart" id="cum-chart" aria-label="Cumulative accuracy and cumulative points by week"></figure>
+  </section>
+</section>
+
+<!-- ======================= MATH ======================= -->
+<section id="view-math" class="view" hidden>
+  <div class="section-title"><h2>Under the hood: math &amp; simulation</h2></div>
+  <p class="muted">Every formula below is computed from the published results and public DraftKings and FanDuel moneylines by <code>sim/pino_sim.py</code>. Numbers update when the engine runs. Picks that have not locked are never shown.</p>
+  <nav class="toc" aria-label="Math sections">
+    <a href="#m1">1. Scoring</a><a href="#m2">2. De-vigging</a><a href="#m3">3. Expected points vs. winning</a><a href="#m4">4. Monte Carlo</a><a href="#m5">5. Stress tests &amp; dollar EV</a>
+  </nav>
+
+  <article class="eq" id="m1">
+    <h3>1. Pool scoring and accuracy</h3>
+    <div class="formula" data-tex="S_w=\sum_{i=1}^{N_w} w_i\,\mathbb{1}[\text{pick}_i=\text{winner}_i],\qquad S_w^{\max}=\sum_{i=1}^{N_w} w_i,\qquad A=\frac{C}{C+I}"></div>
+    <dl class="vars">
+      <div><dt><span data-tex-inline="S_w"></span></dt><dd>points scored in week <span data-tex-inline="w"></span></dd></div>
+      <div><dt><span data-tex-inline="w_i"></span></dt><dd>confidence weight on game <span data-tex-inline="i"></span>; each weight from <span data-tex-inline="17-N_w"></span> to 16 is used once</dd></div>
+      <div><dt><span data-tex-inline="\mathbb{1}[\cdot]"></span></dt><dd>1 if the pick won, 0 if it lost or the game tied</dd></div>
+      <div><dt><span data-tex-inline="S_w^{\max}"></span></dt><dd>max possible points that week</dd></div>
+      <div><dt><span data-tex-inline="A"></span></dt><dd>accuracy: correct picks <span data-tex-inline="C"></span> over decided picks <span data-tex-inline="C+I"></span>; ties excluded</dd></div>
+    </dl>
+    <p class="intuition">A correct pick is worth exactly its weight, so one miss on a 16 costs as much as sixteen misses on a 1. Accuracy treats every game equally; points do not.</p>
+    <div class="worked" id="worked-scoring"></div>
+  </article>
+
+  <article class="eq" id="m2">
+    <h3>2. Same-book moneyline de-vigging</h3>
+    <div class="formula" data-tex="\pi(m)=\begin{cases}\dfrac{100}{m+100}&m>0\\[4pt]\dfrac{-m}{-m+100}&m<0\end{cases}\qquad p_a^{b}=\frac{\pi(m_a^{b})}{\pi(m_a^{b})+\pi(m_h^{b})}\qquad p_a=\frac{p_a^{\text{DK}}+p_a^{\text{FD}}}{2}"></div>
+    <dl class="vars">
+      <div><dt><span data-tex-inline="m_a^{b}, m_h^{b}"></span></dt><dd>American moneylines for the away and home team at book <span data-tex-inline="b"></span> (DraftKings or FanDuel)</dd></div>
+      <div><dt><span data-tex-inline="\pi(m)"></span></dt><dd>raw implied probability, which still includes the book’s margin</dd></div>
+      <div><dt><span data-tex-inline="p_a^{b}"></span></dt><dd>away win probability after removing that book’s margin from its own pair</dd></div>
+      <div><dt><span data-tex-inline="p_a"></span></dt><dd>average of the two books’ de-vigged probabilities</dd></div>
+    </dl>
+    <p class="intuition">Each book prices both sides a little above 100% combined. Dividing each side by the pair’s total removes that margin within the same book, so lines from different books are never mixed.</p>
+    <div class="worked" id="worked-devig"></div>
+    <div class="tablewrap" tabindex="0"><table id="market-table"><thead><tr>
+      <th scope="col">Game</th><th scope="col">Status</th><th scope="col">DK away / home</th><th scope="col">DK de-vig away</th><th scope="col">FD away / home</th><th scope="col">FD de-vig away</th><th scope="col">Average away</th><th scope="col">Favorite</th><th scope="col">Favorite win %</th></tr></thead><tbody></tbody></table></div>
+    <p class="muted small" id="market-source"></p>
+  </article>
+
+  <article class="eq" id="m3">
+    <h3>3. Expected points vs. season-first optimization</h3>
+    <div class="formula" data-tex="\mathbb{E}[S]=\sum_{i=1}^{N} w_i\,p_i"></div>
+    <div class="formula" data-tex="P(\text{1st})=\Pr\!\left(S_{\text{banked}}+S_{\text{rest}}>\max_{j\in\text{opponents}} S^{(j)}\right)"></div>
+    <dl class="vars">
+      <div><dt><span data-tex-inline="p_i"></span></dt><dd>de-vigged probability that the picked team in game <span data-tex-inline="i"></span> wins</dd></div>
+      <div><dt><span data-tex-inline="\mathbb{E}[S]"></span></dt><dd>expected points for the week</dd></div>
+      <div><dt><span data-tex-inline="S_{\text{banked}}"></span></dt><dd>season points already scored</dd></div>
+      <div><dt><span data-tex-inline="S^{(j)}"></span></dt><dd>final season total of opponent <span data-tex-inline="j"></span></dd></div>
+    </dl>
+    <p class="intuition">Expected points rewards the card with the best average score. Winning the league depends on beating the best opponent, so a card can trade a few expected points for a better chance of finishing first when the leaders’ picks are known or likely.</p>
+    <div class="worked" id="worked-ev"></div>
+  </article>
+
+  <article class="eq" id="m4">
+    <h3>4. Season-first Monte Carlo engine</h3>
+    <div class="formula" data-tex="\hat P(\text{1st})=\frac{1}{N}\sum_{n=1}^{N}\frac{\mathbb{1}\!\left[S_n=S_n^{\max}\right]}{k_n}\qquad \hat P(\text{1st})\;\pm\;1.96\sqrt{\frac{\hat P(1-\hat P)}{N}}"></div>
+    <dl class="vars">
+      <div><dt><span data-tex-inline="N"></span></dt><dd>number of simulated season paths</dd></div>
+      <div><dt><span data-tex-inline="S_n"></span></dt><dd>Erik’s season total on path <span data-tex-inline="n"></span>; <span data-tex-inline="S_n^{\max}"></span> is the top total among all 45 entrants on that path</dd></div>
+      <div><dt><span data-tex-inline="k_n"></span></dt><dd>number of entrants tied for first (fractional tie split)</dd></div>
+      <div><dt><span data-tex-inline="\pm 1.96\sqrt{\hat P(1-\hat P)/N}"></span></dt><dd>95% Monte Carlo error from simulation noise alone</dd></div>
+    </dl>
+    <p class="intuition">Each path plays out the remaining games once and scores all 45 entrants on those same outcomes. Repeating this hundreds of thousands of times turns “how often do I finish first?” into a measured share, with a known simulation error.</p>
+    <div class="worked" id="worked-mc"></div>
+    <div class="tablewrap" tabindex="0"><table id="mc-table"><thead><tr>
+      <th scope="col">Run</th><th scope="col">Paths</th><th scope="col">Seeds</th><th scope="col">Field model</th><th scope="col">P(1st)</th><th scope="col">P(weekly win)</th><th scope="col">Season EV</th><th scope="col">Weekly EV</th></tr></thead><tbody></tbody></table></div>
+  </article>
+
+  <article class="eq" id="m5">
+    <h3>5. Stress testing and dollar-EV sensitivity</h3>
+    <div class="formula" data-tex="\Delta \mathrm{EV}_{\text{weekly}}=\$200\,\big(\hat P_c(\text{weekly win})-\hat P_0(\text{weekly win})\big)"></div>
+    <div class="formula" data-tex="\Delta \mathrm{EV}_{\text{season}}=\$3{,}150\,\big(\hat P_c(\text{1st})-\hat P_0(\text{1st})\big)\qquad \text{pot}=18\times\$200+\$3{,}150=\$6{,}750"></div>
+    <dl class="vars">
+      <div><dt><span data-tex-inline="c"></span></dt><dd>a candidate card (a weight swap or a flipped pick), or a stressed input</dd></div>
+      <div><dt><span data-tex-inline="0"></span></dt><dd>the card being evaluated</dd></div>
+      <div><dt><span data-tex-inline="\Delta\mathrm{EV}"></span></dt><dd>change in expected prize dollars from switching</dd></div>
+    </dl>
+    <p class="intuition">A change is only worth making if it raises the chance of finishing first by more than simulation noise. Dollar EV converts those probabilities into prize money; season-title odds govern, and total prize money breaks ties.</p>
+    <div class="worked" id="worked-stress"></div>
+  </article>
+
+  <details class="method"><summary>Model assumptions</summary><ul id="assumptions"></ul></details>
+</section>
+
+<footer class="foot"><p>Pino Pick’em Edge · <a href="https://erik.blog/pino-pickem-edge/">erik.blog/pino-pickem-edge</a></p></footer>
+<noscript>Enable JavaScript to load the results.</noscript>
+</main>
+</body>
+</html>
