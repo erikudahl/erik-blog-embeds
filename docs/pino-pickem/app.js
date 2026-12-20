@@ -20,7 +20,7 @@ const ml = x => x == null ? '-' : (x > 0 ? '+' + x : String(x).replace('-', '−
 const SVGNS = 'http://www.w3.org/2000/svg';
 const svgEl = (tag, attrs = {}, text) => { const e = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); if (text != null) e.textContent = text; return e; };
 
-let weeks = [], analysis = null, sortColumn = null, ascending = true;
+let weeks = [], analysis = null, standings = null, standingsSort = 'season', sortColumn = null, ascending = true;
 const openMath = new Set();
 
 /* ---------------- data ---------------- */
@@ -64,6 +64,7 @@ function route() {
   const q = new URL(location.href).searchParams;
   const view = (q.get('view') || '').toLowerCase();
   if (view === 'success' || view === 'season') return {view: 'season'};
+  if (view === 'standings') return {view: 'season', standings: true};
   if (view === 'math' || view === 'methodology') return {view: 'math'};
   return {view: 'archive'};
 }
@@ -76,13 +77,16 @@ function requestedWeek() {
 function showView() {
   const {view} = route();
   for (const v of ['archive', 'season', 'math']) byId('view-' + v).hidden = v !== view;
+  const onStandings = route().standings === true;
+  const current = onStandings ? 'standings' : view;
   for (const a of byId('tabs').querySelectorAll('a')) {
-    if (a.dataset.view === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    if (a.dataset.view === current) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
   const titles = {archive: 'Weekly archive', season: 'Season analysis', math: 'Math & simulation'};
-  document.title = 'Pino Pick’em Edge | ' + titles[view];
+  document.title = 'Pino Pick’em Edge | ' + (onStandings ? 'Standings' : titles[view]);
   if (view === 'archive') renderArchive();
   if (view === 'season') renderSeason();
+  if (onStandings) { const el = byId('standings'); if (el) requestAnimationFrame(() => el.scrollIntoView({block: 'start'})); }
   if (view === 'math') renderMath();
   renderMathAll();
 }
@@ -334,6 +338,36 @@ function fillTable(id, rows) {
     const tr = node('tr'); cells.forEach(c => tr.append(node('td', c))); return tr;
   }));
 }
+function ordinal(n) { const sfx = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (sfx[(v - 20) % 10] || sfx[v] || sfx[0]); }
+function signed(n) { return n === 0 ? '0' : (n > 0 ? '+' : '-') + Math.abs(n); }
+function renderStandings() {
+  const sec = byId('standings');
+  if (!sec) return;
+  if (!standings || !Array.isArray(standings.entries) || !standings.entries.length) { sec.hidden = true; return; }
+  sec.hidden = false;
+  const st = standings, e = st.erik;
+  byId('standings-note').textContent = 'Snapshot ' + st.snapshot + ', ' + st.status + '. ' + st.note;
+  const kpi = [['Erik overall', ordinal(e.season_rank) + ' of ' + st.entrants], ['Erik season total', e.season_points.toLocaleString()],
+    ['Leader', st.leader_points.toLocaleString()], ['Erik behind 1st', String(e.behind_first)],
+    ['Erik Week ' + st.week + ' live', e.week_points + ' pts, ' + ordinal(e.week_rank)]];
+  byId('standings-kpi').replaceChildren(...kpi.map(([l, v]) => { const d = node('div'); d.append(node('dt', l), node('dd', v)); return d; }));
+  const rows = st.entries.slice();
+  if (standingsSort === 'week') rows.sort((a, b) => a.week_rank - b.week_rank || b.season_points - a.season_points);
+  else rows.sort((a, b) => a.season_rank - b.season_rank || b.week_points - a.week_points);
+  byId('standings-table').querySelector('tbody').replaceChildren(...rows.map(r => {
+    const tr = node('tr');
+    if (r.is_erik) tr.className = 'erik-row';
+    const cells = [r.season_rank, r.entry, r.season_points.toLocaleString(), r.behind_first, r.is_erik ? '-' : signed(r.gap_vs_erik), r.week_rank, r.week_points];
+    cells.forEach((c, i) => { const td = node('td', c); if (i !== 1) td.className = 'num'; tr.append(td); });
+    if (r.is_erik) { const y = node('span', ' (you)'); y.className = 'you'; tr.children[1].append(y); }
+    return tr;
+  }));
+  byId('standings-by-season').setAttribute('aria-pressed', String(standingsSort !== 'week'));
+  byId('standings-by-week').setAttribute('aria-pressed', String(standingsSort === 'week'));
+}
+byId('standings-by-season').addEventListener('click', () => { standingsSort = 'season'; renderStandings(); });
+byId('standings-by-week').addEventListener('click', () => { standingsSort = 'week'; renderStandings(); });
+
 let seasonRendered = false;
 function renderSeason() {
   if (!analysis || seasonRendered) return;
@@ -448,11 +482,13 @@ async function load() {
   inflight = true;
   byId('refresh').disabled = true;
   try {
-    const [r1, r2] = await Promise.all([fetch('data/pickem.json', {cache: 'no-store'}), fetch('data/analysis.json', {cache: 'no-store'})]);
+    const [r1, r2, r3] = await Promise.all([fetch('data/pickem.json', {cache: 'no-store'}), fetch('data/analysis.json', {cache: 'no-store'}), fetch('data/standings.json', {cache: 'no-store'}).catch(() => null)]);
+    standings = r3 && r3.ok ? await r3.json().catch(() => null) : null;
     if (!r1.ok) throw new Error('Unavailable');
     weeks = projectWeeks(await r1.json());
     analysis = r2.ok ? await r2.json() : null;
     seasonRendered = mathRendered = false;
+    renderStandings();
     byId('status').textContent = weeks.length ? '' : 'No completed games have been published yet.';
     showView();
   } catch {

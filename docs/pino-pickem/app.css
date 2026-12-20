@@ -100,3 +100,11 @@ tr.mathrow>td{white-space:normal;background:var(--wash);padding:.9rem 1rem}
 /* Per-game math cards: stack vertically so long worked equations are never clipped. */
 .mathgrid{grid-template-columns:1fr}
 .mathcard .formula{font-size:1.02rem}
+
+/* Pool standings */
+#standings{scroll-margin-top:1rem}
+.standings-controls{margin:.6rem 0}
+.standings-controls button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:650}
+#standings-table tbody tr.erik-row td{background:#e3efe6;font-weight:700;color:var(--accent);border-top:2px solid var(--accent);border-bottom:2px solid var(--accent)}
+#standings-table .you{font-weight:500;font-size:.85em}
+.standings-wrap{max-height:none}

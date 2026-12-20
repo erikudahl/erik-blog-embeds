@@ -22,6 +22,7 @@
 <nav class="tabs" id="tabs" aria-label="Views">
   <a href="?week=all" data-view="archive">Weekly archive</a>
   <a href="?view=success" data-view="season">Season analysis</a>
+  <a href="?view=standings" data-view="standings">Standings</a>
   <a href="?view=math" data-view="math">Under the hood: math &amp; simulation</a>
 </nav>
 
@@ -62,6 +63,21 @@
   <section class="summary" aria-labelledby="season-totals-title">
     <div><h2 id="season-totals-title">Season totals</h2><p id="season-coverage" class="muted"></p></div>
     <dl id="season-metrics"></dl>
+  </section>
+
+  <section aria-labelledby="standings-title" id="standings">
+    <h2 id="standings-title">Pool standings</h2>
+    <p class="muted" id="standings-note"></p>
+    <dl class="kpi standings-kpi" id="standings-kpi"></dl>
+    <div class="controls standings-controls" role="group" aria-label="Sort standings">
+      <button type="button" id="standings-by-season" aria-pressed="true">Overall standings</button>
+      <button type="button" id="standings-by-week" aria-pressed="false">Week 16 live</button>
+    </div>
+    <div class="tablewrap standings-wrap" role="region" aria-labelledby="standings-title" tabindex="0">
+      <table id="standings-table"><thead><tr>
+        <th scope="col" class="num">Overall rank</th><th scope="col">Entry</th><th scope="col" class="num">Season total</th><th scope="col" class="num">Behind 1st</th><th scope="col" class="num">Gap vs Erik</th><th scope="col" class="num">Week 16 rank</th><th scope="col" class="num">Week 16 live points</th></tr></thead><tbody></tbody></table>
+    </div>
+    <p class="muted small">Behind 1st is the gap to the season leader. Gap vs Erik is positive when an entry is ahead of Erik and negative when it is behind. Tied season totals share a rank. Week 16 points are live and can still change.</p>
   </section>
 
   <section aria-labelledby="weight-title">
