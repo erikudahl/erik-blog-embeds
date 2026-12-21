@@ -1,0 +1,1221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="liam-catalog" content="./youtube-catalog.json" />
+    <title>Liam Pecararo | Reel Room</title>
+    <style>
+      :root {
+        font-family: "Inter", "Arial", sans-serif;
+        color: #edf4f9;
+        background: #081724;
+        --border: #345061;
+        --muted: #b3c8d6;
+        --blue: #77d7f5;
+        --card: #102638;
+        --input: #0d2131;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      button,
+      select,
+      input,
+      summary {
+        font: inherit;
+      }
+      a {
+        color: var(--blue);
+        text-underline-offset: 3px;
+      }
+      button,
+      select,
+      input {
+        color: inherit;
+        background: var(--input);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+      }
+      button,
+      summary,
+      select {
+        cursor: pointer;
+      }
+      button {
+        padding: 0.58rem 0.78rem;
+      }
+      button:hover,
+      summary:hover,
+      button[aria-current="true"] {
+        border-color: var(--blue);
+        color: var(--blue);
+      }
+      button:focus-visible,
+      summary:focus-visible,
+      a:focus-visible,
+      select:focus-visible,
+      input:focus-visible {
+        outline: 3px solid var(--blue);
+        outline-offset: 2px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(2.1rem, 5vw, 4.5rem);
+        letter-spacing: -0.06em;
+        line-height: 1.05;
+      }
+      h2 {
+        font-size: clamp(1.65rem, 3vw, 2.5rem);
+        letter-spacing: -0.035em;
+      }
+      h3 {
+        font-size: 1.08rem;
+      }
+      small,
+      .sub {
+        color: var(--muted);
+      }
+      small {
+        font-size: 0.85rem;
+      }
+      main {
+        max-width: 1450px;
+        margin: auto;
+        padding: clamp(0.9rem, 3vw, 3rem);
+      }
+      header {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 1rem;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 1.15rem;
+        margin-bottom: 1.4rem;
+      }
+      .sub {
+        margin-top: 0.5rem;
+        line-height: 1.5;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(17rem, 1fr);
+        gap: clamp(1rem, 2vw, 2rem);
+      }
+      .stage {
+        min-width: 0;
+      }
+      .screen {
+        position: relative;
+        aspect-ratio: 16/9;
+        width: 100%;
+        background: #030a0e;
+        overflow: hidden;
+        border-radius: 6px;
+        border: 1px solid var(--border);
+      }
+      .screen iframe,
+      .poster {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        display: block;
+      }
+      .poster {
+        position: relative;
+        padding: 0;
+        background: #060e15;
+      }
+      .poster img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .poster .play {
+        position: absolute;
+        left: 1.25rem;
+        bottom: 1.25rem;
+        font-size: 1rem;
+        font-weight: 750;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: #e5f6fd;
+        color: #081724;
+        border-radius: 4px;
+        padding: 0.65rem 0.95rem;
+      }
+      .play:before {
+        content: "";
+        border-top: 5px solid transparent;
+        border-bottom: 5px solid transparent;
+        border-left: 8px solid currentColor;
+      }
+      .now {
+        margin-top: 0.9rem;
+      }
+      .now .meta {
+        color: var(--blue);
+        font-size: 0.85rem;
+        font-weight: 650;
+      }
+      .now h3 {
+        margin: 0.4rem 0 0.55rem;
+        font-size: clamp(1.2rem, 2vw, 1.8rem);
+        line-height: 1.2;
+        letter-spacing: -0.025em;
+      }
+      .links {
+        display: flex;
+        gap: 0.85rem;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .links a {
+        font-size: 0.9rem;
+      }
+      .notes {
+        margin-top: 0.8rem;
+      }
+      .notes summary {
+        color: var(--muted);
+        padding: 0.4rem 0;
+      }
+      .description {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        line-height: 1.6;
+        font-size: 0.94rem;
+        color: #d4e1e9;
+        padding: 0.65rem 0;
+      }
+      .chapter-list {
+        padding: 0;
+        list-style: none;
+        margin: 0.45rem 0;
+      }
+      .chapter-list button {
+        border: 0;
+        text-align: left;
+        padding: 0.32rem 0;
+        background: none;
+      }
+      .chapter-list time {
+        color: var(--blue);
+        font-variant-numeric: tabular-nums;
+        margin-right: 0.6rem;
+      }
+      .featured {
+        border-top: 3px solid var(--blue);
+        padding-top: 0.8rem;
+        min-width: 0;
+      }
+      .featured h2 {
+        font-size: 1.35rem;
+        margin: 0 0 0.5rem;
+      }
+      .feature {
+        border: 0;
+        border-bottom: 1px solid var(--border);
+        border-radius: 0;
+        display: grid;
+        grid-template-columns: 5.2rem 1fr;
+        align-items: center;
+        gap: 0.8rem;
+        text-align: left;
+        width: 100%;
+        background: transparent;
+        padding: 0.75rem 0.35rem;
+      }
+      .feature img {
+        object-fit: cover;
+        width: 100%;
+        aspect-ratio: 16/9;
+        border-radius: 3px;
+      }
+      .feature strong,
+      .feature small {
+        display: block;
+      }
+      .feature strong {
+        font-size: 0.95rem;
+        line-height: 1.35;
+      }
+      .feature small {
+        font-size: 0.8rem;
+        margin-bottom: 0.2rem;
+        color: var(--blue);
+      }
+      .feature[aria-current="true"] {
+        background: var(--card);
+      }
+      .archive {
+        border-top: 1px solid var(--border);
+        margin-top: 2rem;
+        padding-top: 1.45rem;
+      }
+      .archive-title,
+      .statusbar {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.7rem;
+        flex-wrap: wrap;
+      }
+      .catalog-status {
+        margin-top: 0.25rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      .filters {
+        display: grid;
+        grid-template-columns: minmax(210px, 2fr) repeat(3, minmax(130px, 1fr));
+        gap: 0.7rem;
+        margin: 1.25rem 0 0.7rem;
+      }
+      .filters label {
+        font-size: 0.82rem;
+        font-weight: 650;
+        color: var(--muted);
+      }
+      input[type="search"],
+      select {
+        display: block;
+        width: 100%;
+        padding: 0.6rem 0.65rem;
+        margin-top: 0.3rem;
+        font-weight: 400;
+        font-size: 0.95rem;
+        min-height: 42px;
+      }
+      .statusbar {
+        align-items: center;
+        margin-bottom: 0.75rem;
+      }
+      .tools,
+      .tabs {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+      }
+      .tabs {
+        gap: 0;
+      }
+      .tabs button {
+        border-radius: 0;
+      }
+      .tabs button:first-child {
+        border-radius: 5px 0 0 5px;
+      }
+      .tabs button:last-child {
+        border-radius: 0 5px 5px 0;
+        margin-left: -1px;
+      }
+      .tabs [aria-pressed="true"] {
+        background: var(--blue);
+        border-color: var(--blue);
+        color: #081724;
+        font-weight: 700;
+      }
+      .tools button,
+      .tools summary {
+        font-size: 0.85rem;
+      }
+      .tools summary {
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 0.58rem 0.78rem;
+        list-style: none;
+      }
+      .cols {
+        position: relative;
+      }
+      .column-list {
+        position: absolute;
+        z-index: 2;
+        right: 0;
+        top: 110%;
+        min-width: 10rem;
+        padding: 0.65rem;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        box-shadow: 0 8px 20px #0007;
+      }
+      .column-list label {
+        display: block;
+        padding: 0.3rem;
+        white-space: nowrap;
+      }
+      .wrap {
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        overflow-x: auto;
+        max-width: 100%;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 0.9rem;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 0.7rem 0.78rem;
+        border-bottom: 1px solid var(--border);
+      }
+      th {
+        color: var(--muted);
+        font-size: 0.81rem;
+        background: var(--card);
+        white-space: nowrap;
+      }
+      th button {
+        border: 0;
+        padding: 0;
+        color: inherit;
+        background: transparent;
+        font-weight: 650;
+      }
+      th[aria-sort="ascending"] button:after {
+        content: " ↑";
+      }
+      th[aria-sort="descending"] button:after {
+        content: " ↓";
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      tr[aria-current="true"] {
+        background: var(--card);
+      }
+      td {
+        vertical-align: middle;
+      }
+      td:first-child {
+        min-width: 16rem;
+      }
+      td:not(:first-child) {
+        white-space: nowrap;
+      }
+      .row-play {
+        border: 0;
+        background: none;
+        text-align: left;
+        padding: 0.15rem 0;
+        color: #edf4f9;
+        font-weight: 650;
+        line-height: 1.45;
+      }
+      .row-play:hover {
+        text-decoration: underline;
+      }
+      .empty {
+        padding: 1.6rem;
+        color: var(--muted);
+      }
+      footer {
+        margin-top: 1.5rem;
+        padding: 1rem 0;
+        border-top: 1px solid var(--border);
+        font-size: 0.87rem;
+        color: var(--muted);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 850px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .featured-list {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 0 0.75rem;
+        }
+        .filters {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 540px) {
+        main {
+          padding: 1rem;
+        }
+        .featured-list {
+          grid-template-columns: 1fr;
+        }
+        .feature {
+          grid-template-columns: 4.4rem 1fr;
+        }
+        .filters label:first-child {
+          grid-column: 1/-1;
+        }
+        .filters label:last-child {
+          grid-column: 1/-1;
+        }
+        .filters {
+          gap: 0.5rem;
+        }
+        .statusbar {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .tools {
+          flex-wrap: wrap;
+        }
+        .column-list {
+          right: auto;
+          left: 0;
+        }
+        td:first-child {
+          min-width: 13rem;
+        }
+        header {
+          align-items: start;
+          flex-direction: column;
+        }
+        .screen {
+          border-radius: 2px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Liam Pecararo</h1>
+          <p class="sub">Reel Room · HC Slovan Bratislava · Forward #39</p>
+        </div>
+        <a href="#archive">Browse the archive ↓</a>
+      </header>
+      <p id="initial" role="status">Loading the public archive…</p>
+      <div id="workspace" hidden>
+        <section class="hero" aria-label="Video player and featured videos">
+          <div class="stage" id="stage">
+            <div id="screen" class="screen"></div>
+            <div class="now">
+              <p id="meta" class="meta"></p>
+              <h3 id="video-title"></h3>
+              <div class="links">
+                <a id="watch" target="_blank" rel="noopener"
+                  >Watch on YouTube ↗</a
+                ><a id="share">Link to this video</a>
+              </div>
+              <details class="notes" id="notes">
+                <summary>Video description and sources</summary>
+                <div class="description" id="description"></div>
+              </details>
+              <details class="notes" id="chapters">
+                <summary id="chapter-heading"></summary>
+                <ol class="chapter-list" id="chapter-list"></ol>
+              </details>
+            </div>
+          </div>
+          <aside class="featured">
+            <h2>Featured videos</h2>
+            <div id="features" class="featured-list"></div>
+          </aside>
+        </section>
+        <section id="archive" class="archive">
+          <div class="archive-title">
+            <h2>Video archive</h2>
+            <div id="totals" class="catalog-status"></div>
+          </div>
+          <form class="filters" id="filters" role="search">
+            <label
+              >Search the archive<input
+                type="search"
+                id="query"
+                placeholder="Opponent, play, title, or date" /></label
+            ><label
+              >Playlist<select id="playlist">
+                <option value="">All playlists</option>
+              </select></label
+            ><label
+              >Season<select id="season">
+                <option value="">All seasons</option>
+              </select></label
+            ><label
+              >Video type<select id="kind">
+                <option value="">All types</option>
+              </select></label
+            >
+          </form>
+          <div class="statusbar">
+            <div class="tabs" aria-label="Archive view">
+              <button id="videos-tab" type="button" aria-pressed="true">
+                Videos</button
+              ><button id="chapters-tab" type="button" aria-pressed="false">
+                Chapters
+              </button>
+            </div>
+            <div class="tools">
+              <button type="button" id="reset">Reset filters</button>
+              <details id="columns" class="cols">
+                <summary>Columns</summary>
+                <div id="column-list" class="column-list"></div>
+              </details>
+              <button type="button" id="export">Download CSV</button>
+            </div>
+          </div>
+          <p
+            id="result"
+            class="catalog-status"
+            aria-live="polite"
+            style="margin-bottom: 0.65rem"
+          ></p>
+          <div class="wrap">
+            <table aria-label="Searchable archive">
+              <thead>
+                <tr id="head"></tr>
+              </thead>
+              <tbody id="body"></tbody>
+            </table>
+            <p class="empty" hidden id="empty">
+              No records match your filters.
+            </p>
+          </div>
+        </section>
+        <footer>
+          <span id="verified"></span> ·
+          <a id="source" target="_blank" rel="noopener">YouTube channel ↗</a>
+          <span id="playlist-source"></span>
+        </footer>
+      </div>
+    </main>
+    <script id="archive-script">
+      "use strict";
+      const byId = (id) => document.getElementById(id);
+      const make = (tag, text) => {
+        const node = document.createElement(tag);
+        if (text !== undefined) node.textContent = text;
+        return node;
+      };
+      const selectOption = (parent, value, label) => {
+        const option = make("option", label);
+        option.value = value;
+        parent.append(option);
+      };
+      const plain = (text) =>
+        String(text || "")
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLowerCase();
+      const duration = (n) => {
+        const seconds = Math.floor(n);
+        return (
+          (seconds >= 3600 ? Math.floor(seconds / 3600) + ":" : "") +
+          (seconds >= 3600
+            ? String(Math.floor(seconds / 60) % 60).padStart(2, "0")
+            : Math.floor(seconds / 60)) +
+          ":" +
+          String(seconds % 60).padStart(2, "0")
+        );
+      };
+      const date = (val) =>
+        val
+          ? new Date(val.slice(0, 10) + "T12:00:00Z").toLocaleDateString(
+              "en-US",
+              {
+                month: "short",
+                day: "numeric",
+                year: "numeric",
+                timeZone: "UTC",
+              },
+            )
+          : "";
+      const columns = [
+        ["title", "Video"],
+        ["chapter", "Chapter"],
+        ["start", "Start"],
+        ["kind", "Type"],
+        ["season", "Season"],
+        ["gameDate", "Game date"],
+        ["publishedAt", "Published"],
+        ["durationSeconds", "Runtime"],
+        ["chapters", "Chapters"],
+      ];
+      const optional = [
+        "kind",
+        "season",
+        "gameDate",
+        "publishedAt",
+        "durationSeconds",
+        "chapters",
+      ];
+      let shown = new Set([
+        "kind",
+        "season",
+        "gameDate",
+        "publishedAt",
+        "durationSeconds",
+      ]);
+      try {
+        const saved = JSON.parse(
+          localStorage.getItem("liam-archive-columns-v1"),
+        );
+        if (Array.isArray(saved))
+          shown = new Set(saved.filter((key) => optional.includes(key)));
+      } catch {}
+      let catalog,
+        byVideo,
+        chosen,
+        chapterStart = 0,
+        view = "videos",
+        sortKey = "publishedAt",
+        ascending = false,
+        selectedRows = [];
+      const queryParams = new URLSearchParams(location.search);
+      const featureChoices = () => {
+        const recent = [...catalog.videos]
+          .filter((v) => v.kind === "Game highlights")
+          .sort((a, b) =>
+            (b.gameDate || "").localeCompare(a.gameDate || ""),
+          )[0];
+        return [
+          ["Professional highlight reel", byVideo.get("h9VDUL0LquE")],
+          ["Latest game", recent],
+          [
+            "Latest Short",
+            [...catalog.videos]
+              .filter((v) => v.format === "Short")
+              .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))[0],
+          ],
+          [
+            "Multi-season archive",
+            catalog.videos.find((v) => v.kind === "Multi-season archive"),
+          ],
+        ].filter((entry) => entry[1]);
+      };
+      function timestampLink(v, t = 0) {
+        const url = new URL(location.href);
+        url.searchParams.set("video", v.id);
+        if (t) url.searchParams.set("t", t);
+        else url.searchParams.delete("t");
+        url.hash = "stage";
+        return url;
+      }
+      function seasonFor(v) {
+        if (v.kind === "Multi-season archive") return "2022–2026";
+        const names = v.playlistIds.map(
+          (id) => catalog.playlists.find((p) => p.id === id)?.title || "",
+        );
+        const match = (
+          v.kind === "Season reel"
+            ? v.title
+            : names.find((title) => /regular season|playoffs/i.test(title)) ||
+              ""
+        ).match(/(20\d{2})[-–](\d{2}|20\d{2})(?!\d)/);
+        return match ? match[1] + "–" + match[2].slice(-2) : "";
+      }
+      function shortTitle(v) {
+        return v.title.replace(/^Liam Pecararo(?: #39)?\s*\|\s*/i, "");
+      }
+      function sourceLink(url, label) {
+        const a = make("a", label);
+        a.href = url;
+        a.rel = "noopener";
+        a.target = "_blank";
+        return a;
+      }
+      function drawDescription(v) {
+        const container = byId("description");
+        container.replaceChildren();
+        const parts = v.description.split(/(https?:\/\/[^\s<>"']+)/g);
+        for (const part of parts) {
+          if (/^https?:\/\//.test(part))
+            container.append(sourceLink(part, part));
+          else container.append(document.createTextNode(part));
+        }
+        byId("notes").hidden = !v.description;
+        byId("notes").open = false;
+      }
+      function startVideo(v, t) {
+        const frame = make("iframe");
+        frame.title = v.title;
+        frame.allow =
+          "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        const url = new URL("https://www.youtube-nocookie.com/embed/" + v.id);
+        url.searchParams.set("autoplay", "1");
+        url.searchParams.set("playsinline", "1");
+        if (t) url.searchParams.set("start", t);
+        if (v.embedAllowed !== false) {
+          frame.src = url;
+          byId("screen").replaceChildren(frame);
+        }
+      }
+      function pick(v, t = 0, play = false, scroll = false, write = true) {
+        chosen = v.id;
+        chapterStart = t;
+        const screen = byId("screen");
+        const poster = make("button");
+        poster.className = "poster";
+        poster.type = "button";
+        poster.setAttribute("aria-label", "Play " + v.title);
+        const img = make("img");
+        img.alt = "";
+        img.src = v.thumbnailUrl;
+        const badge = make(
+          "span",
+          v.embedAllowed === false
+            ? "Watch on YouTube"
+            : t
+              ? "Play from " + duration(t)
+              : "Play video",
+        );
+        badge.className = "play";
+        poster.append(img, badge);
+        poster.onclick = () => {
+          if (v.embedAllowed === false)
+            window.open(v.watchUrl, "_blank", "noopener");
+          else startVideo(v, t);
+        };
+        screen.replaceChildren(poster);
+        if (play && v.embedAllowed !== false) startVideo(v, t);
+        byId("video-title").textContent = v.title;
+        byId("meta").textContent = [
+          v.kind,
+          seasonFor(v),
+          date(v.gameDate),
+          duration(v.durationSeconds),
+        ]
+          .filter(Boolean)
+          .join(" · ");
+        const watch = new URL(v.watchUrl);
+        if (t) watch.searchParams.set("t", t + "s");
+        byId("watch").href = watch;
+        byId("share").href = timestampLink(v, t);
+        drawDescription(v);
+        byId("chapters").hidden = !v.chapters.length;
+        byId("chapters").open = false;
+        byId("chapter-heading").textContent =
+          "Chapters (" + v.chapters.length + ")";
+        const list = byId("chapter-list");
+        list.replaceChildren();
+        for (const c of v.chapters) {
+          const li = make("li"),
+            b = make("button"),
+            time = make("time", duration(c.start));
+          b.append(time, document.createTextNode(c.title));
+          b.onclick = () => pick(v, c.start, true, false);
+          li.append(b);
+          list.append(li);
+        }
+        document
+          .querySelectorAll("[data-video]")
+          .forEach((el) =>
+            el.setAttribute("aria-current", String(el.dataset.video === v.id)),
+          );
+        if (write)
+          try {
+            history.replaceState(null, "", timestampLink(v, t));
+          } catch {}
+        if (scroll) byId("stage").scrollIntoView({ block: "start" });
+      }
+      function drawFeatures() {
+        const pane = byId("features");
+        pane.replaceChildren();
+        for (const [caption, v] of featureChoices()) {
+          const b = make("button");
+          b.type = "button";
+          b.className = "feature";
+          b.dataset.video = v.id;
+          const img = make("img");
+          img.src = v.thumbnailUrl;
+          img.alt = "";
+          img.loading = "lazy";
+          const info = make("span");
+          info.append(
+            make("small", caption + " · " + duration(v.durationSeconds)),
+            make("strong", shortTitle(v)),
+          );
+          b.append(img, info);
+          b.onclick = () => pick(v, 0, true, true);
+          pane.append(b);
+        }
+      }
+      function activeColumns() {
+        return columns.filter(
+          ([key]) =>
+            key === "title" ||
+            (key === "chapter" || key === "start"
+              ? view === "chapters"
+              : shown.has(key)),
+        );
+      }
+      function cellValue(row, key) {
+        const v = row.v;
+        switch (key) {
+          case "chapter":
+            return row.chapter?.title || "";
+          case "start":
+            return row.chapter?.start ?? 0;
+          case "season":
+            return seasonFor(v);
+          case "chapters":
+            return v.chapters.length;
+          default:
+            return v[key] ?? "";
+        }
+      }
+      function display(row, key) {
+        const val = cellValue(row, key);
+        if (key === "durationSeconds" || key === "start") return duration(val);
+        if (key === "publishedAt" || key === "gameDate")
+          return date(val) || "—";
+        return String(val || (val === 0 ? 0 : "—"));
+      }
+      function sortRows(a, b) {
+        const x = cellValue(a, sortKey),
+          y = cellValue(b, sortKey);
+        if (x === "" && y !== "") return 1;
+        if (y === "" && x !== "") return -1;
+        const compare =
+          typeof x === "number" ? x - y : String(x).localeCompare(String(y));
+        return (
+          (ascending ? compare : -compare) ||
+          a.v.title.localeCompare(b.v.title) ||
+          (a.chapter?.start || 0) - (b.chapter?.start || 0)
+        );
+      }
+      function draw() {
+        const pid = byId("playlist").value,
+          season = byId("season").value,
+          kind = byId("kind").value,
+          terms = plain(byId("query").value)
+            .trim()
+            .split(/\s+/)
+            .filter(Boolean);
+        const rows = [];
+        for (const v of catalog.videos) {
+          if (
+            (pid && !v.playlistIds.includes(pid)) ||
+            (season && seasonFor(v) !== season) ||
+            (kind && v.kind !== kind)
+          )
+            continue;
+          const chapters = view === "videos" ? [null] : v.chapters;
+          for (const chapter of chapters) {
+            const search = plain(
+              [
+                v.title,
+                v.kind,
+                v.gameDate,
+                v.publishedAt?.slice(0, 10),
+                seasonFor(v),
+                v.id,
+                chapter ? chapter.title : v.description,
+                chapter ? "" : v.chapters.map((c) => c.title).join(" "),
+                v.playlistIds
+                  .map(
+                    (id) => catalog.playlists.find((p) => p.id === id)?.title,
+                  )
+                  .join(" "),
+              ].join(" "),
+            );
+            if (terms.every((t) => search.includes(t)))
+              rows.push({ v, chapter });
+          }
+        }
+        const visible = activeColumns();
+        if (!visible.some(([key]) => key === sortKey)) {
+          sortKey = "title";
+          ascending = true;
+        }
+        selectedRows = rows.sort(sortRows);
+        byId("videos-tab").setAttribute(
+          "aria-pressed",
+          String(view === "videos"),
+        );
+        byId("chapters-tab").setAttribute(
+          "aria-pressed",
+          String(view === "chapters"),
+        );
+        byId("result").textContent =
+          rows.length +
+          " " +
+          (view === "videos"
+            ? rows.length === 1
+              ? "video"
+              : "videos"
+            : rows.length === 1
+              ? "chapter"
+              : "chapters");
+        const head = byId("head"),
+          body = byId("body");
+        head.replaceChildren();
+        body.replaceChildren();
+        for (const [key, label] of visible) {
+          const th = make("th"),
+            btn = make("button", label);
+          th.scope = "col";
+          th.setAttribute(
+            "aria-sort",
+            sortKey === key ? (ascending ? "ascending" : "descending") : "none",
+          );
+          btn.type = "button";
+          btn.onclick = () => {
+            ascending =
+              sortKey === key
+                ? !ascending
+                : ![
+                    "publishedAt",
+                    "gameDate",
+                    "durationSeconds",
+                    "chapters",
+                  ].includes(key);
+            sortKey = key;
+            draw();
+          };
+          th.append(btn);
+          head.append(th);
+        }
+        for (const row of rows) {
+          const tr = make("tr");
+          tr.dataset.video = row.v.id;
+          tr.setAttribute("aria-current", String(row.v.id === chosen));
+          for (const [key] of visible) {
+            const td = make("td");
+            if (key === "title" || key === "chapter") {
+              const b = make("button", display(row, key));
+              b.className = "row-play";
+              b.onclick = () =>
+                pick(row.v, row.chapter?.start || 0, true, true);
+              td.append(b);
+            } else td.textContent = display(row, key);
+            tr.append(td);
+          }
+          body.append(tr);
+        }
+        byId("empty").hidden = rows.length > 0;
+        const p = catalog.playlists.find((p) => p.id === pid);
+        const origin = byId("playlist-source");
+        origin.replaceChildren();
+        if (p) origin.append(" · ", sourceLink(p.url, "Original playlist ↗"));
+      }
+      function setupColumns() {
+        const pane = byId("column-list");
+        pane.replaceChildren();
+        for (const [key, name] of columns.filter(([key]) =>
+          optional.includes(key),
+        )) {
+          const wrap = make("label"),
+            box = make("input");
+          box.type = "checkbox";
+          box.checked = shown.has(key);
+          box.onchange = () => {
+            if (box.checked) shown.add(key);
+            else shown.delete(key);
+            try {
+              localStorage.setItem(
+                "liam-archive-columns-v1",
+                JSON.stringify([...shown]),
+              );
+            } catch {}
+            draw();
+          };
+          wrap.append(box, document.createTextNode(" " + name));
+          pane.append(wrap);
+        }
+      }
+      function csv() {
+        const cols = activeColumns();
+        const escape = (text) => {
+          let value = String(text ?? "");
+          if (/^[=+@\-]/.test(value)) value = "'" + value;
+          return '"' + value.replaceAll('"', '""') + '"';
+        };
+        const lines = [cols.map((c) => c[1]).concat(["YouTube URL"])];
+        for (const row of selectedRows) {
+          const url = new URL(row.v.watchUrl);
+          if (row.chapter) url.searchParams.set("t", row.chapter.start + "s");
+          lines.push(cols.map(([key]) => display(row, key)).concat([url.href]));
+        }
+        const blob = new Blob(
+          [
+            "\ufeff" +
+              lines.map((row) => row.map(escape).join(",")).join("\r\n"),
+          ],
+          { type: "text/csv;charset=utf-8" },
+        );
+        const href = URL.createObjectURL(blob);
+        const link = make("a");
+        link.href = href;
+        link.download = "liam-pecararo-" + view + ".csv";
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(href), 1000);
+      }
+      function mount(data) {
+        if (
+          !Array.isArray(data.videos) ||
+          !Array.isArray(data.playlists) ||
+          !data.videos.length ||
+          !data.channel
+        )
+          throw Error("Unexpected archive format");
+        const firstLoad = !catalog;
+        const previousFilters = Object.fromEntries(
+          ["playlist", "season", "kind"].map((id) => [id, byId(id).value]),
+        );
+        if (!firstLoad) {
+          for (const id of Object.keys(previousFilters)) {
+            const select = byId(id);
+            for (const extra of Array.from(
+              select.querySelectorAll("option"),
+            ).slice(1))
+              extra.remove();
+          }
+        }
+        catalog = data;
+        byVideo = new Map(catalog.videos.map((v) => [v.id, v]));
+        const playlists = [...catalog.playlists].sort(
+          (a, b) => b.count - a.count,
+        );
+        for (const p of playlists) {
+          selectOption(
+            byId("playlist"),
+            p.id,
+            p.title.replace(/^Liam Pecararo\s*\|\s*/, "") +
+              " (" +
+              p.count +
+              ")",
+          );
+        }
+        for (const s of [
+          ...new Set(catalog.videos.map(seasonFor).filter(Boolean)),
+        ]
+          .sort()
+          .reverse())
+          selectOption(byId("season"), s, s);
+        for (const type of [
+          ...new Set(catalog.videos.map((v) => v.kind)),
+        ].sort())
+          selectOption(byId("kind"), type, type);
+        if (
+          firstLoad &&
+          catalog.playlists.some((p) => p.id === queryParams.get("playlist"))
+        )
+          byId("playlist").value = queryParams.get("playlist");
+        if (!firstLoad) {
+          for (const [id, value] of Object.entries(previousFilters)) {
+            const select = byId(id);
+            select.value = Array.from(select.querySelectorAll("option")).some(
+              (o) => o.value === value,
+            )
+              ? value
+              : "";
+          }
+        }
+        byId("filters").onsubmit = (e) => e.preventDefault();
+        if (firstLoad)
+          for (const id of ["query", "playlist", "season", "kind"])
+            byId(id).addEventListener(
+              id === "query" ? "input" : "change",
+              draw,
+            );
+        byId("reset").onclick = () => {
+          byId("filters").reset();
+          draw();
+        };
+        byId("videos-tab").onclick = () => {
+          view = "videos";
+          draw();
+        };
+        byId("chapters-tab").onclick = () => {
+          view = "chapters";
+          draw();
+        };
+        byId("export").onclick = csv;
+        byId("totals").textContent =
+          catalog.videos.length +
+          " videos · " +
+          catalog.playlists.length +
+          " playlists · " +
+          catalog.videos.reduce((n, v) => n + v.chapters.length, 0) +
+          " chapters";
+        byId("source").href = catalog.channel.url;
+        byId("verified").textContent =
+          "Catalog checked " + date(catalog.checkedAt);
+        setupColumns();
+        drawFeatures();
+        draw();
+        if (!firstLoad && byVideo.has(chosen)) {
+          for (const feature of byId("features").querySelectorAll(
+            "[data-video]",
+          ))
+            feature.setAttribute(
+              "aria-current",
+              String(feature.dataset.video === chosen),
+            );
+          return;
+        }
+        const selected =
+          byVideo.get(queryParams.get("video")) ||
+          featureChoices()[0]?.[1] ||
+          catalog.videos[0];
+        const t = Number(queryParams.get("t"));
+        pick(
+          selected,
+          Number.isFinite(t) && t >= 0 && t < selected.durationSeconds
+            ? Math.floor(t)
+            : 0,
+          false,
+          false,
+          false,
+        );
+        byId("initial").hidden = true;
+        byId("workspace").hidden = false;
+      }
+      let pending = false;
+      async function refresh() {
+        if (pending || document.hidden) return;
+        pending = true;
+        try {
+          const url = document.querySelector(
+            'meta[name="liam-catalog"]',
+          ).content;
+          const response = await fetch(url, { cache: "no-cache" });
+          if (!response.ok) throw Error("Archive request failed");
+          const updated = await response.json();
+          if (!catalog || updated.checkedAt !== catalog.checkedAt)
+            mount(updated);
+        } catch {
+          if (catalog) return;
+          const notice = byId("initial");
+          notice.replaceChildren(
+            document.createTextNode("The archive feed could not be loaded. "),
+          );
+          const retry = make("button", "Retry");
+          retry.onclick = refresh;
+          notice.append(
+            retry,
+            document.createTextNode(" · "),
+            sourceLink(
+              "https://www.youtube.com/playlist?list=PLGuiakhiRQis",
+              "Open the full YouTube playlist",
+            ),
+          );
+        } finally {
+          pending = false;
+        }
+      }
+      refresh();
+      setInterval(refresh, 300000);
+      document.addEventListener("visibilitychange", refresh);
+    </script>
+  </body>
+</html>
