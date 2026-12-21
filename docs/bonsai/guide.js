@@ -123,7 +123,7 @@ function setup({ plants, guides }, collection) {
       byId("no-photo").hidden = false;
       toggle.parentElement.hidden = true;
     });
-    image.src = "/photos/" + encodeURIComponent(guide.review_date) + "/" +
+    image.src = "/erik-blog-embeds/bonsai/photos/" + encodeURIComponent(guide.review_date) + "/" +
       encodeURIComponent(guide.filename.replace(/\.[^.]+$/, "")) + ".webp";
   }
 
