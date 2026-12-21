@@ -1,64 +1,64 @@
 {
- "generated": "2026-12-20T03:29:38+00:00",
+ "generated": "2026-12-21T02:58:44+00:00",
  "engine": "sim/pino_sim.py",
  "season": {
   "totals": {
-   "finals": 210,
-   "correct": 143,
-   "incorrect": 66,
-   "ties": 1,
-   "points": 1355,
-   "max_points": 1908,
-   "accuracy": 0.684211,
-   "capture_rate": 0.710168,
-   "record": "143-66-1",
+   "finals": 222,
+   "correct": 150,
+   "incorrect": 70,
+   "ties": 2,
+   "points": 1407,
+   "max_points": 1996,
+   "accuracy": 0.681818,
+   "capture_rate": 0.70491,
+   "record": "150-70-2",
    "weeks": 15
   },
   "by_weight": [
    {
     "weight": 1,
-    "correct": 3,
+    "correct": 4,
     "incorrect": 2,
     "ties": 0,
-    "points": 3,
-    "decided": 5,
-    "accuracy": 0.6
+    "points": 4,
+    "decided": 6,
+    "accuracy": 0.666667
    },
    {
     "weight": 2,
     "correct": 4,
     "incorrect": 4,
-    "ties": 0,
+    "ties": 1,
     "points": 8,
     "decided": 8,
     "accuracy": 0.5
    },
    {
     "weight": 3,
-    "correct": 6,
+    "correct": 7,
     "incorrect": 7,
     "ties": 0,
-    "points": 18,
-    "decided": 13,
-    "accuracy": 0.461538
+    "points": 21,
+    "decided": 14,
+    "accuracy": 0.5
    },
    {
     "weight": 4,
-    "correct": 14,
+    "correct": 15,
     "incorrect": 0,
     "ties": 0,
-    "points": 56,
-    "decided": 14,
+    "points": 60,
+    "decided": 15,
     "accuracy": 1.0
    },
    {
     "weight": 5,
     "correct": 5,
-    "incorrect": 9,
+    "incorrect": 10,
     "ties": 0,
     "points": 25,
-    "decided": 14,
-    "accuracy": 0.357143
+    "decided": 15,
+    "accuracy": 0.333333
    },
    {
     "weight": 6,
@@ -72,56 +72,56 @@
    {
     "weight": 7,
     "correct": 6,
-    "incorrect": 8,
+    "incorrect": 9,
     "ties": 0,
     "points": 42,
-    "decided": 14,
-    "accuracy": 0.428571
+    "decided": 15,
+    "accuracy": 0.4
    },
    {
     "weight": 8,
-    "correct": 11,
+    "correct": 12,
     "incorrect": 3,
     "ties": 0,
-    "points": 88,
-    "decided": 14,
-    "accuracy": 0.785714
+    "points": 96,
+    "decided": 15,
+    "accuracy": 0.8
    },
    {
     "weight": 9,
-    "correct": 11,
+    "correct": 12,
     "incorrect": 3,
     "ties": 0,
-    "points": 99,
-    "decided": 14,
-    "accuracy": 0.785714
+    "points": 108,
+    "decided": 15,
+    "accuracy": 0.8
    },
    {
     "weight": 10,
     "correct": 7,
-    "incorrect": 6,
+    "incorrect": 7,
     "ties": 1,
     "points": 70,
-    "decided": 13,
-    "accuracy": 0.538462
+    "decided": 14,
+    "accuracy": 0.5
    },
    {
     "weight": 11,
-    "correct": 11,
+    "correct": 12,
     "incorrect": 3,
     "ties": 0,
-    "points": 121,
-    "decided": 14,
-    "accuracy": 0.785714
+    "points": 132,
+    "decided": 15,
+    "accuracy": 0.8
    },
    {
     "weight": 12,
     "correct": 11,
-    "incorrect": 3,
+    "incorrect": 4,
     "ties": 0,
     "points": 132,
-    "decided": 14,
-    "accuracy": 0.785714
+    "decided": 15,
+    "accuracy": 0.733333
    },
    {
     "weight": 13,
@@ -152,12 +152,12 @@
    },
    {
     "weight": 16,
-    "correct": 8,
+    "correct": 9,
     "incorrect": 6,
     "ties": 0,
-    "points": 128,
-    "decided": 14,
-    "accuracy": 0.571429
+    "points": 144,
+    "decided": 15,
+    "accuracy": 0.6
    }
   ],
   "weekly": [
@@ -373,18 +373,18 @@
    },
    {
     "week": 15,
-    "asOf": "2026-12-20T01:23:36.155Z",
-    "finals": 2,
-    "correct": 2,
-    "incorrect": 0,
-    "ties": 0,
-    "points": 28,
-    "max_points": 28,
-    "capture_rate": 1.0,
-    "accuracy": 1.0,
+    "asOf": "2026-12-21T02:58:13.077Z",
+    "finals": 14,
+    "correct": 9,
+    "incorrect": 4,
+    "ties": 1,
+    "points": 80,
+    "max_points": 116,
+    "capture_rate": 0.689655,
+    "accuracy": 0.692308,
     "complete_week": false,
-    "cumulative_accuracy": 0.684211,
-    "cumulative_points": 1355
+    "cumulative_accuracy": 0.681818,
+    "cumulative_points": 1407
    }
   ]
  },
@@ -394,13 +394,13 @@
  },
  "market": {
   "week": 15,
-  "source": "VegasInsider NFL Week 15 odds, https://www.vegasinsider.com/nfl/nfl-week-15-odds-2026/ (DraftKings and FanDuel columns, pregame lines as listed; page captured 2026-12-19 ~22:20 ET). Public market data only; contains no picks.",
+  "source": "VegasInsider NFL Week 15 odds, https://www.vegasinsider.com/nfl/nfl-week-15-odds-2026/ (DraftKings and FanDuel columns, pregame lines as listed; page captured 2026-12-19 ~22:20 ET) for games already final. Lines for DET @ MIN and NE @ KC refreshed from DraftKings and FanDuel on 2026-12-20 ~19:30 ET (pregame). Public market data only; contains no picks.",
   "method": "Same-book pairs: each DraftKings and FanDuel pair is de-vigged proportionally, then the two books are averaged.",
   "games": [
    {
     "away": "CHI",
     "home": "BUF",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 151,
      "home": -180,
@@ -450,7 +450,7 @@
    {
     "away": "CIN",
     "home": "CAR",
-    "final": false,
+    "final": true,
     "dk": {
      "away": -171,
      "home": 144,
@@ -475,7 +475,7 @@
    {
     "away": "CLE",
     "home": "NYG",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 123,
      "home": -146,
@@ -500,7 +500,7 @@
    {
     "away": "JAX",
     "home": "HOU",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 176,
      "home": -210,
@@ -525,7 +525,7 @@
    {
     "away": "BAL",
     "home": "PIT",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 119,
      "home": -141,
@@ -550,7 +550,7 @@
    {
     "away": "ATL",
     "home": "WAS",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 208,
      "home": -252,
@@ -575,7 +575,7 @@
    {
     "away": "MIA",
     "home": "GB",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 630,
      "home": -940,
@@ -600,7 +600,7 @@
    {
     "away": "NO",
     "home": "TB",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 260,
      "home": -322,
@@ -625,7 +625,7 @@
    {
     "away": "IND",
     "home": "TEN",
-    "final": false,
+    "final": true,
     "dk": {
      "away": -105,
      "home": -113,
@@ -650,7 +650,7 @@
    {
     "away": "NYJ",
     "home": "ARI",
-    "final": false,
+    "final": true,
     "dk": {
      "away": -216,
      "home": 180,
@@ -675,7 +675,7 @@
    {
     "away": "DEN",
     "home": "LV",
-    "final": false,
+    "final": true,
     "dk": {
      "away": -296,
      "home": 241,
@@ -700,7 +700,7 @@
    {
     "away": "DAL",
     "home": "LAR",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 181,
      "home": -218,
@@ -727,50 +727,50 @@
     "home": "MIN",
     "final": false,
     "dk": {
-     "away": 171,
-     "home": -205,
-     "raw_away": 0.369004,
-     "raw_home": 0.672131,
-     "p_away": 0.354424,
-     "overround": 0.041135
+     "away": 161,
+     "home": -192,
+     "raw_away": 0.383142,
+     "raw_home": 0.657534,
+     "p_away": 0.368166,
+     "overround": 0.040676
     },
     "fd": {
-     "away": 166,
-     "home": -198,
-     "raw_away": 0.37594,
-     "raw_home": 0.66443,
-     "p_away": 0.361352,
-     "overround": 0.040369
+     "away": 168,
+     "home": -200,
+     "raw_away": 0.373134,
+     "raw_home": 0.666667,
+     "p_away": 0.358852,
+     "overround": 0.039801
     },
-    "p_away": 0.357888,
-    "p_home": 0.642112,
+    "p_away": 0.363509,
+    "p_home": 0.636491,
     "favorite": "MIN",
-    "p_favorite": 0.642112
+    "p_favorite": 0.636491
    },
    {
     "away": "NE",
     "home": "KC",
     "final": false,
     "dk": {
-     "away": 444,
-     "home": -596,
-     "raw_away": 0.183824,
-     "raw_home": 0.856322,
-     "p_away": 0.176729,
-     "overround": 0.040145
+     "away": 440,
+     "home": -590,
+     "raw_away": 0.185185,
+     "raw_home": 0.855072,
+     "p_away": 0.178019,
+     "overround": 0.040258
     },
     "fd": {
-     "away": 480,
-     "home": -650,
-     "raw_away": 0.172414,
-     "raw_home": 0.866667,
-     "p_away": 0.165929,
-     "overround": 0.03908
+     "away": 460,
+     "home": -620,
+     "raw_away": 0.178571,
+     "raw_home": 0.861111,
+     "p_away": 0.171756,
+     "overround": 0.039683
     },
-    "p_away": 0.171329,
-    "p_home": 0.828671,
+    "p_away": 0.174887,
+    "p_home": 0.825113,
     "favorite": "KC",
-    "p_favorite": 0.828671
+    "p_favorite": 0.825113
    },
    {
     "away": "SF",
@@ -798,24 +798,12 @@
     "p_favorite": 0.812497
    }
   ],
-  "remaining_games": 14,
+  "remaining_games": 2,
   "open_weights": [
-   16,
    14,
-   12,
-   11,
-   10,
-   9,
-   8,
-   7,
-   6,
-   5,
-   4,
-   3,
-   2,
-   1
+   6
   ],
-  "market_baseline_expected_points_remaining": 77.934323,
+  "market_baseline_expected_points_remaining": 15.370526,
   "market_baseline_note": "Expected points of picking every market favourite with weights ranked by win probability. Not Erik's card."
  },
  "simulation": {
@@ -859,7 +847,7 @@
     "paths_per_field": 180,
     "by_model": {
      "market": {
-      "p_first": 0.229833,
+      "p_first": 0.281355,
       "se_first": 0.001394,
       "p_weekly": 0.010524,
       "ev_season": 723.975,
@@ -867,7 +855,7 @@
       "exp_week_points": 77.738678
      },
      "consensus_shrunk": {
-      "p_first": 0.309226,
+      "p_first": 0.298966,
       "se_first": 0.001533,
       "p_weekly": 0.03312,
       "ev_season": 974.061667,
@@ -875,7 +863,7 @@
       "exp_week_points": 77.738678
      },
      "chronological_default": {
-      "p_first": 0.252219,
+      "p_first": 0.278645,
       "se_first": 0.00144,
       "p_weekly": 0.007217,
       "ev_season": 794.488333,
@@ -884,17 +872,17 @@
      }
     },
     "average": {
-     "p_first": 0.263759,
+     "p_first": 0.286322,
      "p_first_range": [
-      0.229833,
-      0.309226
+      0.278645,
+      0.298966
      ],
      "p_weekly": 0.016954,
      "ev_season": 830.841667,
      "ev_weekly": 3.390712,
      "ev_total": 834.232379
     },
-    "mc_95_half_width": 0.001662
+    "mc_95_half_width": 0.001705
    },
    "sensitivity": {
     "paths": 147000,
@@ -945,8 +933,8 @@
     "mc_95_half_width": 0.002255
    }
   },
-  "card_evaluated": "market baseline",
-  "standings_input": "proxy field calibrated to the recorded standing (rank 3 of 45, 15 behind first); replace with the CBS grid",
+  "card_evaluated": "Erik's saved card, exact-locks run after the 14 final games (2026-12-20 19:33 ET, 270,000 paths, 3 field models, exact CBS grid). Only first-place shares were recomputed in that run: exploratory P(weekly win) and EV columns, and the whole sensitivity run, are from the 2026-12-19 pregame proxy run and are not current",
+  "standings_input": "CBS grid pasted by Erik, 2026-12-20 19:28 ET snapshot (45 entrants, exact locked picks and remaining weights)",
   "prizes": {
    "entry_fee": 150,
    "entries": 45,

@@ -2,7 +2,7 @@
  "weeks": [
   {
    "week": 15,
-   "asOf": "2026-12-20T01:23:36.155Z",
+   "asOf": "2026-12-21T02:58:13.077Z",
    "games": [
     {
      "away": "SF",
@@ -17,6 +17,90 @@
      "winner": "SEA",
      "pick": "SEA",
      "weight": 15
+    },
+    {
+     "away": "CHI",
+     "home": "BUF",
+     "winner": "BUF",
+     "pick": "BUF",
+     "weight": 4
+    },
+    {
+     "away": "ATL",
+     "home": "WAS",
+     "winner": "ATL",
+     "pick": "WAS",
+     "weight": 10
+    },
+    {
+     "away": "BAL",
+     "home": "PIT",
+     "winner": "TIE",
+     "pick": "PIT",
+     "weight": 2
+    },
+    {
+     "away": "CIN",
+     "home": "CAR",
+     "winner": "CAR",
+     "pick": "CIN",
+     "weight": 5
+    },
+    {
+     "away": "CLE",
+     "home": "NYG",
+     "winner": "NYG",
+     "pick": "NYG",
+     "weight": 3
+    },
+    {
+     "away": "IND",
+     "home": "TEN",
+     "winner": "TEN",
+     "pick": "TEN",
+     "weight": 1
+    },
+    {
+     "away": "JAX",
+     "home": "HOU",
+     "winner": "JAX",
+     "pick": "HOU",
+     "weight": 7
+    },
+    {
+     "away": "MIA",
+     "home": "GB",
+     "winner": "GB",
+     "pick": "GB",
+     "weight": 16
+    },
+    {
+     "away": "NO",
+     "home": "TB",
+     "winner": "NO",
+     "pick": "TB",
+     "weight": 12
+    },
+    {
+     "away": "NYJ",
+     "home": "ARI",
+     "winner": "NYJ",
+     "pick": "NYJ",
+     "weight": 9
+    },
+    {
+     "away": "DAL",
+     "home": "LAR",
+     "winner": "LAR",
+     "pick": "LAR",
+     "weight": 8
+    },
+    {
+     "away": "DEN",
+     "home": "LV",
+     "winner": "DEN",
+     "pick": "DEN",
+     "weight": 11
     }
    ]
   },
