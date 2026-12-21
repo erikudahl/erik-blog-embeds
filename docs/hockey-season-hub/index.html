@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b56">
+  <link rel="canonical" href="https://erik.blog/hockey-season-hub/">
+  <title>Hockey Season Hub | UHL season explorer</title>
+  <meta name="description" content="Explore UHL roster and waiver observations, anonymous matchup scores and league scoring. Search the season archive, compare players and calculate a fantasy stat line.">
+  <style>
+    :root{color-scheme:light;--ink:#173247;--muted:#4b6274;--accent:#245f88;--accent-dark:#173b56;--line:#c7d5df;--ice:#eef4f8;--paper:#fff;--warning:#785016;--warning-bg:#fff6e5}
+    *{box-sizing:border-box}
+    body{margin:0;background:#f2f6fa;color:var(--ink);font:1rem/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-underline-offset:3px}
+    a:hover{color:var(--accent-dark)}
+    button,input,select{font:inherit}
+    button,a,input,select,summary{-webkit-tap-highlight-color:transparent}
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #1b76b1;outline-offset:3px}
+    [hidden]{display:none!important}
+    .uhl-skip{position:absolute;left:1rem;top:-6rem;background:white;padding:.75rem 1rem;z-index:10}
+    .uhl-skip:focus{top:1rem}
+    .uhl-topbar{border-bottom:1px solid var(--line);background:var(--paper)}
+    .uhl-topbar-inner{max-width:1440px;margin:auto;padding:.55rem clamp(1rem,3vw,2.5rem);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+    .uhl-topbar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700;font-size:.875rem;letter-spacing:.035em}
+    .uhl-season{font-size:.875rem;font-weight:600;color:var(--muted);white-space:nowrap}
+    #uhl-live{max-width:1440px;margin:0 auto;padding:clamp(1.25rem,3vw,2.25rem) clamp(1rem,3vw,2.5rem) 3rem;min-width:0}
+    #uhl-live h1,#uhl-live h2,#uhl-live h3{line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+    #uhl-live h1{font-size:clamp(1.9rem,3.4vw,2.8rem);margin:0 0 .7rem;font-weight:750}
+    #uhl-live h2{font-size:1.45rem;margin:0 0 .6rem}
+    #uhl-live h3{font-size:1.1rem;margin:0 0 .5rem}
+    #uhl-live p{margin:.45rem 0 .85rem}
+    .uhl-intro{max-width:78ch;color:var(--muted);margin-bottom:1rem!important}
+    .uhl-eyebrow{font-size:.875rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 .5rem!important}
+    #uhl-live button,#uhl-live a.uhl-action,#uhl-live select,#uhl-live input{border:1px solid #aabfce;border-radius:.4rem;background:var(--paper);color:var(--ink);min-height:44px;padding:.55rem .75rem;max-width:100%}
+    #uhl-live button{cursor:pointer;font-weight:650;min-width:44px}
+    #uhl-live button:hover:not(:disabled),#uhl-live a.uhl-action:hover{border-color:var(--accent);background:#edf4f9}
+    #uhl-live button:disabled{cursor:default;color:#64798a;background:#edf1f4;border-color:#cbd7df}
+    #uhl-live .uhl-primary{background:var(--accent-dark);border-color:var(--accent-dark);color:white}
+    #uhl-live .uhl-primary:hover:not(:disabled){background:#245a7d;color:white}
+    #uhl-live a.uhl-action{display:inline-flex;align-items:center;text-decoration:none;font-weight:650}
+    #uhl-live select{appearance:none;padding-right:2.4rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23173247' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;cursor:pointer}
+    #uhl-live label{display:flex;flex-direction:column;gap:.35rem;min-width:0;font-size:.875rem;font-weight:650}
+    #uhl-live label input,#uhl-live label select{font-size:1rem}
+    .uhl-actions{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:.85rem 0}
+    .uhl-meta{font-size:.875rem;color:var(--muted)}
+    .uhl-source-box{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--paper);border-radius:.4rem;padding:1rem;margin:1.25rem 0}
+    .uhl-source-heading{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+    .uhl-source-heading h2{font-size:1rem!important;letter-spacing:0!important;margin:0!important}
+    .uhl-status{display:inline-block;border-radius:3px;background:var(--ice);color:var(--accent-dark);padding:.25rem .55rem;font-size:.875rem;font-weight:650}
+    .uhl-status[data-tone="warning"]{background:var(--warning-bg);color:var(--warning)}
+    .uhl-status[data-tone="error"]{background:#fff0ed;color:#9b352b}
+    .uhl-freshness{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:1rem 0 .6rem}
+    .uhl-source-card{border-left:2px solid #bdcfdd;padding:.1rem .8rem;min-width:0}
+    #uhl-live .uhl-source-card h3{font-size:.875rem;letter-spacing:0;margin:0 0 .35rem}
+    #uhl-live .uhl-source-card p{font-size:.875rem;margin:.25rem 0}
+    .uhl-source-card .uhl-source-date{font-variant-numeric:tabular-nums}
+    .uhl-source-card .uhl-source-note{color:var(--muted)}
+    .uhl-source-card[data-tone="warning"]{border-left-color:#bd8b37}
+    .uhl-advice-note{background:var(--warning-bg);color:var(--warning);border-radius:.3rem;padding:.7rem .85rem;font-size:.875rem}
+    .uhl-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-top:1.6rem}
+    .uhl-section-heading p{margin:0!important}
+    .uhl-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:.8rem 0 1.4rem}
+    #uhl-live .uhl-metrics button{border:1px solid var(--line);border-top:3px solid #3d7197;border-radius:.4rem;text-align:left;background:var(--paper);padding:.85rem 1rem;min-width:0;font-size:.875rem;font-weight:600}
+    .uhl-metrics strong{display:block;font-size:1.7rem;line-height:1.2;font-weight:750;font-variant-numeric:tabular-nums;margin-bottom:.25rem}
+    .uhl-explorer{background:var(--paper);border:1px solid var(--line);border-radius:.5rem;padding:clamp(.8rem,2vw,1.25rem);min-width:0}
+    .uhl-controls{display:grid;grid-template-columns:minmax(15rem,1fr) minmax(13rem,1.3fr) auto;gap:.8rem;align-items:end;margin-bottom:.85rem}
+    .uhl-controls select,.uhl-controls input{width:100%;min-width:0}
+    .uhl-collection-note{font-size:.875rem;color:var(--muted);margin:.5rem 0 .85rem!important}
+    .uhl-table-tools{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin:.3rem 0 .65rem}
+    #uhl-live details{min-width:0}
+    #uhl-live summary{cursor:pointer;min-height:44px;padding:.55rem .1rem;font-size:1rem;font-weight:650}
+    .uhl-column-picker{width:100%}
+    .uhl-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0 .6rem;background:var(--ice);border:1px solid var(--line);border-radius:.35rem;padding:.5rem .8rem;margin-bottom:.7rem}
+    #uhl-live .uhl-checks label{display:flex;flex-direction:row;gap:.55rem;align-items:center;min-height:44px;font-size:.875rem;font-weight:500;cursor:pointer}
+    #uhl-live [type="checkbox"]{min-height:0;width:1.15rem;height:1.15rem;flex:none;accent-color:var(--accent)}
+    .uhl-scroll{width:100%;max-width:100%;overflow:auto;max-height:65vh;border:1px solid var(--line);border-radius:.35rem;overscroll-behavior:contain;scrollbar-color:#87a4b9 #eaf0f5}
+    #uhl-live table{min-width:100%;width:max-content;border-collapse:separate;border-spacing:0;margin:0;font-size:1rem}
+    #uhl-live th,#uhl-live td{padding:.7rem .8rem;border:0;border-bottom:1px solid #dce5ec;text-align:left;vertical-align:top;max-width:36ch;overflow-wrap:anywhere}
+    #uhl-live td{min-width:8rem}
+    #uhl-live thead th{position:sticky;top:0;background:var(--accent-dark);color:white;z-index:1;white-space:nowrap}
+    #uhl-live thead button{border:0;padding:.35rem 0;background:transparent!important;color:white!important;min-height:44px;text-align:left;font-size:.875rem;white-space:nowrap}
+    #uhl-live thead button:focus-visible{outline-color:#c4e7ff}
+    #uhl-live tbody tr:nth-child(even){background:#f4f8fb}
+    #uhl-live tbody tr:hover{background:#eaf2f8}
+    #uhl-live td:first-child{min-width:5.5rem}
+    .uhl-pagebar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;margin-top:1rem}
+    .uhl-pagination{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+    .uhl-page{font-size:.875rem;font-variant-numeric:tabular-nums}
+    #uhl-live .uhl-page-size{display:flex;flex-direction:row;align-items:center;gap:.65rem;font-size:.875rem}
+    .uhl-body{padding:1rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper);margin-top:1rem;min-width:0}
+    #uhl-live .uhl-record-heading{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;margin-bottom:.75rem}
+    #uhl-live .uhl-record-heading h3{margin:0}
+    .uhl-fields{display:grid;grid-template-columns:minmax(8rem,13rem) minmax(0,1fr);gap:.55rem 1rem;margin:0}
+    #uhl-live dt{font-weight:650;overflow-wrap:anywhere}
+    #uhl-live dd{margin:0;overflow-wrap:anywhere;white-space:pre-line;min-width:0}
+    #uhl-live dd ul{margin:0;padding-left:1.2rem}
+    #uhl-live dd li+li{margin-top:.5rem}
+    .uhl-tools-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-top:1.25rem}
+    .uhl-player-selectors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+    .uhl-player-selectors select{width:100%;min-width:0}
+    .uhl-compare-scroll{max-height:60vh}
+    .uhl-calcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin:1rem 0}
+    .uhl-calcs label{justify-content:space-between}
+    .uhl-calcs small{display:block;font-size:.875rem;font-weight:400;color:var(--muted)}
+    .uhl-calcs input{width:100%;font-variant-numeric:tabular-nums}
+    .uhl-score-total{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:.5rem;border-top:1px solid var(--line)}
+    #uhl-total{font-size:1.4rem;color:var(--accent-dark);font-variant-numeric:tabular-nums}
+    .uhl-footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem;color:var(--muted);font-size:.875rem}
+    .uhl-footer p{max-width:90ch}
+    @media(max-width:900px){.uhl-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.uhl-controls>button{grid-column:1/-1;justify-self:start}.uhl-freshness{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.uhl-topbar-inner{gap:.5rem}.uhl-season{font-size:.875rem}.uhl-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}.uhl-controls,.uhl-player-selectors{grid-template-columns:minmax(0,1fr)}.uhl-controls>button{width:100%}.uhl-fields{grid-template-columns:minmax(0,1fr);gap:.2rem}.uhl-fields dd{margin:0 0 .7rem}.uhl-fields .uhl-fields{border-left:2px solid var(--line);padding-left:.7rem}.uhl-actions>button,.uhl-actions>a{flex:1;justify-content:center;text-align:center}.uhl-source-box{padding:.8rem}.uhl-source-card{padding-left:.6rem}.uhl-scroll{max-height:62vh}.uhl-pagebar{align-items:stretch}.uhl-pagination{width:100%;justify-content:space-between}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <a class="uhl-skip" href="#uhl-explorer">Skip to season records</a>
+  <header class="uhl-topbar">
+    <div class="uhl-topbar-inner">
+      <a href="https://erik.blog/work-with-me/">Erik Udahl / Projects</a>
+      <span class="uhl-season">UHL · 2026–27</span>
+    </div>
+  </header>
+  <main id="uhl-live" data-feed="./data.json" aria-labelledby="uhl-title">
+    <p class="uhl-eyebrow">Fantasy hockey</p>
+    <h1 id="uhl-title">Hockey Season Hub</h1>
+    <p class="uhl-intro">Search roster and waiver records, compare NHL players and review anonymous matchup scores. Use the league’s scoring weights to test a stat line.</p>
+    <div class="uhl-actions">
+      <button id="uhl-refresh" type="button" class="uhl-primary">Refresh saved records</button>
+    </div>
+    <section class="uhl-source-box" aria-labelledby="uhl-source-title">
+      <div class="uhl-source-heading">
+        <h2 id="uhl-source-title">Source freshness</h2>
+        <span id="uhl-status" class="uhl-status">Loading saved observations</span>
+      </div>
+      <p id="uhl-time" class="uhl-meta" role="status" aria-live="polite">Loading the saved UHL season…</p>
+      <div id="uhl-freshness" class="uhl-freshness" hidden></div>
+      <p class="uhl-meta">Refresh checks for newly saved records. It does not fetch a live ESPN update. Source times are shown in Eastern Time.</p>
+      <p id="uhl-advice-note" class="uhl-advice-note" hidden></p>
+    </section>
+    <div id="uhl-content" hidden>
+      <div class="uhl-section-heading">
+        <h2>Browse the season</h2>
+        <p id="uhl-collection-total" class="uhl-meta"></p>
+      </div>
+      <div class="uhl-metrics" id="uhl-metrics" aria-label="Jump to a collection"></div>
+      <section id="uhl-explorer" class="uhl-explorer" aria-label="Season records explorer" tabindex="-1">
+        <div class="uhl-controls">
+          <label for="uhl-collection">Collection<select id="uhl-collection"></select></label>
+          <label for="uhl-search">Search this collection<input type="search" id="uhl-search" placeholder="Name, team, date or statistic" autocomplete="off"></label>
+          <button type="button" id="uhl-export">Export filtered CSV</button>
+        </div>
+        <p id="uhl-collection-note" class="uhl-collection-note"></p>
+        <details class="uhl-column-picker">
+          <summary id="uhl-columns-summary">Choose table columns</summary>
+          <div id="uhl-columns" class="uhl-checks"></div>
+        </details>
+        <div class="uhl-table-tools">
+          <p class="uhl-meta" id="uhl-count" role="status" aria-live="polite"></p>
+          <span class="uhl-meta">Select a column heading to sort.</span>
+        </div>
+        <div class="uhl-scroll" tabindex="0" role="region" aria-label="Season records table. Scroll horizontally for more columns.">
+          <table><thead id="uhl-head"></thead><tbody id="uhl-rows"></tbody></table>
+        </div>
+        <div class="uhl-pagebar">
+          <div class="uhl-pagination">
+            <button id="uhl-prev" type="button">Previous</button>
+            <span id="uhl-page" class="uhl-page" aria-live="polite"></span>
+            <button id="uhl-next" type="button">Next</button>
+          </div>
+          <label class="uhl-page-size" for="uhl-limit">Rows per page<select id="uhl-limit"><option value="25">25</option><option value="50">50</option><option value="100">100</option><option value="0">All</option></select></label>
+        </div>
+        <div id="uhl-detail" hidden tabindex="-1" class="uhl-body" role="region" aria-label="Complete record"></div>
+      </section>
+      <section class="uhl-tools-grid" aria-labelledby="uhl-tools-title">
+        <div class="uhl-section-heading"><h2 id="uhl-tools-title">Use the numbers</h2></div>
+        <details class="uhl-body">
+          <summary>Compare two players</summary>
+          <p class="uhl-meta">Compare the saved roster and available-player observations. A blank value means the statistic was not recorded. The available-player pool may be incomplete.</p>
+          <div class="uhl-player-selectors">
+            <label for="uhl-first">First player<select id="uhl-first"></select></label>
+            <label for="uhl-second">Second player<select id="uhl-second"></select></label>
+          </div>
+          <div id="uhl-compare" class="uhl-scroll uhl-compare-scroll" tabindex="0" role="region" aria-label="Player comparison"></div>
+        </details>
+        <details class="uhl-body">
+          <summary>Calculate a stat line with UHL scoring</summary>
+          <p class="uhl-meta">Enter a hypothetical stat line to see its value under the saved UHL scoring weights. This calculation does not change any player or matchup record.</p>
+          <div id="uhl-calcs" class="uhl-calcs"></div>
+          <div class="uhl-score-total">
+            <p><strong id="uhl-total" role="status" aria-live="polite">0 fantasy points</strong></p>
+            <button id="uhl-reset-calculator" type="button">Reset stat line</button>
+          </div>
+        </details>
+      </section>
+    </div>
+    <noscript><p>This explorer needs JavaScript to load the saved season records.</p></noscript>
+    <footer class="uhl-footer">
+      <p>Results marked provisional can change when the next source observation is saved.</p>
+    </footer>
+  </main>
+  <script src="./explorer.js" defer></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d8e85beb5a32c9',t:'MTc5Nzg3NzI5OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d8e85beb5a32c9',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
