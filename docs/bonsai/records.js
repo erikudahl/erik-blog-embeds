@@ -165,7 +165,7 @@ function startCatalog(root, project, endpoint) {
     if(refreshing) return;
     refreshing=true;
     try {
-      const sources = {collection:'/collection-data.json',archive:'/growth/sessions.json',trimming:'/guide-data.json',documents:'/care/documents.json',master:'/care/pages/master/index.json',plan:'/care/pages/plan/index.json'};
+      const sources = {collection:'/erik-blog-embeds/bonsai/collection-data.json',archive:'/erik-blog-embeds/bonsai/growth/sessions.json',trimming:'/erik-blog-embeds/bonsai/guide-data.json',documents:'/erik-blog-embeds/bonsai/care/documents.json',master:'/erik-blog-embeds/bonsai/care/pages/master/index.json',plan:'/erik-blog-embeds/bonsai/care/pages/plan/index.json'};
       const pairs = await Promise.all(Object.entries(sources).map(async ([name,path])=>{
         const response = await fetch(path,{cache:'no-cache',signal:AbortSignal.timeout(20000)});
         if (!response.ok) throw new Error('Source unavailable');
