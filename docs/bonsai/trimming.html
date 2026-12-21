@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f1">
+  <meta name="description" content="A photo guide to pruning, cleanup and growth for a collection of ficus bonsai and golden pothos.">
+  <title>Plant trimming guide · Bonsai Care</title>
+  <link rel="stylesheet" href="./guide.css">
+  <script src="./guide.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-head">
+      <div class="masthead">
+        <a class="identity" href="/erik-blog-embeds/bonsai/collection.html">Bonsai Care</a>
+        <nav aria-label="Main navigation">
+          <a href="/erik-blog-embeds/bonsai/collection.html">Plant collection</a>
+          <a href="/erik-blog-embeds/bonsai/?view=trimming" aria-current="page">Trimming guide</a>
+        <a href="/erik-blog-embeds/bonsai/growth/archive.html">Photo archive</a><a href="/erik-blog-embeds/bonsai/growth/">Plants over time</a><a href="/erik-blog-embeds/bonsai/care/">Guide &amp; plan</a></nav>
+      </div>
+      <h1>Plant trimming guide</h1>
+      <p>Choose a plant and select a numbered point on its photo to see what to keep, remove, or guide.</p>
+    </header>
+    <p id="load-status" role="status">Loading the photo guides…</p>
+    <noscript>Enable JavaScript to open the interactive photo guides.</noscript>
+    <section id="guide" aria-label="Photo trimming guides" hidden>
+      <div class="toolbar">
+        <label for="plant">Plant<select id="plant" name="plant"></select></label>
+        <label for="edition">Review date<select id="edition" name="date"></select></label>
+        <button id="share" type="button">Copy guide link</button>
+        <span id="share-status" role="status"></span>
+      </div>
+      <label id="manual-share" hidden>Copy this link<input type="text" readonly></label>
+      <p id="verdict" class="verdict" hidden></p>
+      <div id="missing" class="missing" hidden>
+        <h2></h2><p></p><button id="other-date" type="button" hidden></button>
+      </div>
+      <div id="spread" class="spread" hidden>
+        <figure>
+          <div class="canvas">
+            <div class="photo" id="photo"><img id="image" alt=""><div id="pins"></div></div>
+            <p class="unavailable" id="no-photo" hidden>The photo could not be loaded. The saved guidance is available below.</p>
+          </div>
+          <figcaption>
+            <span id="photo-name"></span>
+            <label class="toggle" for="show-pins"><input id="show-pins" type="checkbox" checked>Show markers</label>
+          </figcaption>
+        </figure>
+        <section class="notes" aria-labelledby="plant-heading">
+          <div class="attribution"><span id="kind"></span><time id="review-date"></time></div>
+          <h2 id="plant-heading"></h2>
+          <p id="decision"></p>
+          <ol id="note-list" aria-label="Photo notes"></ol>
+          <p class="sr-only" id="active-detail" role="status"></p>
+          <div id="later" hidden><h3>For later</h3><p></p></div>
+          <a id="source" target="_blank" rel="noopener noreferrer" hidden>Read the horticultural source <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

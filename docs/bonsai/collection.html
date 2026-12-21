@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f1">
+  <meta name="description" content="Explore a collection of ficus bonsai and golden pothos through plant profiles, dated photographs, growing notes, and care history.">
+  <title>Plant collection · Bonsai Care</title>
+  <link rel="stylesheet" href="./guide.css">
+  <link rel="stylesheet" href="./collection.css">
+  <script src="./collection.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-head">
+      <div class="masthead"><a class="identity" href="./collection.html">Bonsai Care</a>
+        <nav aria-label="Main navigation"><a href="./collection.html" aria-current="page">Plant collection</a><a href="./?view=trimming">Trimming guide</a><a href="/erik-blog-embeds/bonsai/growth/archive.html">Photo archive</a><a href="/erik-blog-embeds/bonsai/growth/">Plants over time</a><a href="/erik-blog-embeds/bonsai/care/">Guide &amp; plan</a><a href="/erik-blog-embeds/bonsai/records.html">Search all records</a></nav>
+      </div>
+      <h1>Plant collection</h1>
+      <p>Follow the collection through dated photographs, care decisions and plans for each plant. <a href="https://erik.blog/one-ficus-became-a-collection/">Read how the collection began.</a></p>
+      <div class="hub-links home-actions"><a href="/erik-blog-embeds/bonsai/care/">Read the full master guide</a><a href="/erik-blog-embeds/bonsai/care/?doc=plan">Winter action plan</a><a href="/erik-blog-embeds/bonsai/growth/archive.html">Browse all photos</a></div>
+    </header>
+    <p id="load-status" role="status">Loading the plant collection…</p>
+    <noscript>Enable JavaScript to browse the plant collection.</noscript>
+    <div id="collection" hidden>
+      <div class="toolbar collection-toolbar">
+        <label for="plant-picker">Plant profile<select id="plant-picker"></select></label>
+        <label for="date-picker" id="date-label" hidden>Photo review<select id="date-picker"></select></label>
+      </div>
+      <div id="collection-view"></div>
+      <section id="winter" class="winter" aria-labelledby="winter-heading" hidden>
+        <div class="section-head"><h2 id="winter-heading">Winter care</h2><time id="winter-date"></time></div>
+        <div id="winter-sections"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

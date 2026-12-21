@@ -1,0 +1,258 @@
+{
+  "plants": [
+    {
+      "id": "axis",
+      "name": "Axis"
+    },
+    {
+      "id": "origin",
+      "name": "Origin"
+    },
+    {
+      "id": "meridian",
+      "name": "Meridian"
+    },
+    {
+      "id": "prop-1",
+      "name": "Prop-1"
+    },
+    {
+      "id": "prop-2",
+      "name": "Prop-2"
+    },
+    {
+      "id": "echo",
+      "name": "Echo"
+    },
+    {
+      "id": "arc",
+      "name": "Arc"
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit"
+    },
+    {
+      "id": "golden-pothos",
+      "name": "Golden pothos"
+    }
+  ],
+  "guides": [
+    {
+      "plant_id": "axis",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6497.HEIC",
+      "alt": "A thin ficus trunk with an upright leafy shoot, a long shoot reaching right, and one leaf resting on the left pot rim.",
+      "decision": "Keep both leafy shoots for trunk development. The only cleanup is at the pot rim.",
+      "marks": [
+        {
+          "x": 28.5,
+          "y": 58.9,
+          "label": "Lift the loose leaf",
+          "detail": "Pick it up by hand only if it comes away freely. Leave it if it is attached.",
+          "action": "cleanup"
+        },
+        {
+          "x": 34,
+          "y": 32.5,
+          "label": "Keep the upright shoot",
+          "detail": "Keep the attached leaves, including the curled ones.",
+          "action": "keep"
+        },
+        {
+          "x": 77,
+          "y": 49,
+          "label": "Keep the long side shoot",
+          "detail": "Leave the leafy end in place while Axis adjusts to its winter light.",
+          "action": "keep"
+        }
+      ]
+    },
+    {
+      "plant_id": "origin",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6419.HEIC",
+      "alt": "Origin’s compact ficus crown is on the left. One long leafy runner extends to the right.",
+      "decision": "Keep the full crown and the long runner through the winter light adjustment.",
+      "marks": [
+        {
+          "x": 77,
+          "y": 30.5,
+          "label": "Keep the runner",
+          "detail": "This is the first shoot I’d reassess for a shorter outline once Origin is steadily opening new leaves.",
+          "action": "keep"
+        },
+        {
+          "x": 34,
+          "y": 40,
+          "label": "Keep the compact crown",
+          "detail": "Leave the leaf clusters and their tips intact.",
+          "action": "keep"
+        }
+      ]
+    },
+    {
+      "plant_id": "meridian",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6492.HEIC",
+      "alt": "Meridian has a leafy upright stem with lighter top growth and broader lower leaves.",
+      "decision": "Let this young ficus continue building its trunk and branches.",
+      "marks": [
+        {
+          "x": 58,
+          "y": 39.2,
+          "label": "Keep the growing tip",
+          "detail": "Let the next leaf open.",
+          "action": "keep"
+        },
+        {
+          "x": 30,
+          "y": 48,
+          "label": "Keep the lower leaves",
+          "detail": "These leaves still contribute to growth, including the ones with pale marks.",
+          "action": "keep"
+        }
+      ]
+    },
+    {
+      "plant_id": "prop-1",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6451.HEIC",
+      "alt": "Two attached leaves, one cupped, flank a small hooked green tip.",
+      "decision": "Keep both leaves and the small green tip. Two leaves are all this cutting has.",
+      "marks": [
+        {
+          "x": 58.5,
+          "y": 20.5,
+          "label": "Keep the hooked tip",
+          "detail": "Leave the pale green growing point intact.",
+          "action": "keep"
+        },
+        {
+          "x": 36,
+          "y": 19,
+          "label": "Keep the cupped leaf",
+          "detail": "The curl alone is no reason to remove this leaf. Keep the broad leaf opposite it too.",
+          "action": "keep"
+        }
+      ]
+    },
+    {
+      "plant_id": "prop-2",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6477.HEIC",
+      "alt": "One large leaf and one smaller cupped leaf surround a central pointed tip above the pot.",
+      "decision": "Keep the two leaves and the slender stem that supports them.",
+      "marks": [
+        {
+          "x": 42.4,
+          "y": 43.4,
+          "label": "Keep the central tip",
+          "detail": "Let it develop without pinching it.",
+          "action": "keep"
+        },
+        {
+          "x": 30,
+          "y": 43.5,
+          "label": "Keep the smaller leaf",
+          "detail": "Preserve this cupped blade and the larger blade on the other side.",
+          "action": "keep"
+        }
+      ]
+    },
+    {
+      "plant_id": "echo",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6444.HEIC",
+      "alt": "Echo’s long thin stem has two widely spaced green leaves. The upper leaf hangs down.",
+      "decision": "Keep both attached green leaves. The hanging upper leaf was already curled in October.",
+      "marks": [
+        {
+          "x": 25,
+          "y": 30,
+          "label": "Keep the hanging upper leaf",
+          "detail": "Track whether it stays green and attached.",
+          "action": "keep"
+        },
+        {
+          "x": 29,
+          "y": 43,
+          "label": "Keep the lower leaf",
+          "detail": "It is Echo’s only other expanded leaf.",
+          "action": "keep"
+        }
+      ]
+    },
+    {
+      "plant_id": "arc",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6457.HEIC",
+      "alt": "A small pale green blade and a narrow green tip sit above a larger rippled blade.",
+      "decision": "Leave the two leaves and the developing tip intact.",
+      "marks": [
+        {
+          "x": 52.7,
+          "y": 49.5,
+          "label": "Keep the pointed green tip",
+          "detail": "Compare it in the next photo to see whether it unfolds.",
+          "action": "keep"
+        },
+        {
+          "x": 43,
+          "y": 59,
+          "label": "Keep the rippled leaf",
+          "detail": "Leave this blade and the smaller, lighter leaf above it.",
+          "action": "keep"
+        }
+      ]
+    },
+    {
+      "plant_id": "orbit",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6464.HEIC",
+      "alt": "One green blade sits above the pot. A reddish curved point is visible beside the leaf stalk.",
+      "decision": "Protect Orbit’s only expanded leaf and leave the reddish point alone.",
+      "marks": [
+        {
+          "x": 68,
+          "y": 25,
+          "label": "Keep the only leaf",
+          "detail": "Orbit has no second expanded blade to take its place.",
+          "action": "keep"
+        },
+        {
+          "x": 47.5,
+          "y": 37.8,
+          "label": "Leave the reddish point",
+          "detail": "Color alone cannot tell us whether this tip will open.",
+          "action": "watch"
+        }
+      ]
+    },
+    {
+      "plant_id": "golden-pothos",
+      "review_date": "2026-11-22",
+      "filename": "IMG_6436.HEIC",
+      "alt": "Two green pothos runners wind around the stand next to the window.",
+      "decision": "Guide these vines around the stand. Their length is a styling choice.",
+      "marks": [
+        {
+          "x": 75,
+          "y": 30,
+          "label": "Guide the window-side vine",
+          "detail": "Ease it toward the room if its leaves touch the cold glass.",
+          "action": "guide"
+        },
+        {
+          "x": 38.5,
+          "y": 50,
+          "label": "Guide the hanging vine",
+          "detail": "Route it loosely around the stand so it leaves Axis a clear path to the window.",
+          "action": "guide"
+        }
+      ],
+      "later": "If you later want a shorter vine, snip just beyond a leaf joint toward the tip, leaving that joint on the plant.",
+      "source_url": "https://extension.psu.edu/pothos-as-a-houseplant"
+    }
+  ]
+}

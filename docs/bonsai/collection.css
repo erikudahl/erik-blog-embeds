@@ -1,0 +1,53 @@
+.section-head,.profile-meta,.record-date {display:flex;align-items:center;flex-wrap:wrap}
+.collection-toolbar a,.back,.guide-link,.card-link {color:var(--green);text-underline-offset:3px}
+.collection-toolbar a {align-self:center;margin:14px 0 0 auto;font-size:14px}
+.section-head {justify-content:space-between;gap:8px;margin:23px 0 12px}
+.section-head h2,.profile h2 {margin:0}
+.section-head time,.review-count,.profile-meta {color:var(--muted);font-size:14px}
+.plant-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.plant-tile {display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;color:var(--ink)}
+.plant-tile:hover {border-color:#829779;box-shadow:0 2px 6px #253e2410}
+.tile-photo {height:166px;display:grid;place-items:center;background:#e7eade}
+.tile-photo img {width:100%;height:100%;min-height:0;object-fit:contain}
+.tile-body {padding:13px 15px 15px}
+.tile-body h3 {margin:0;font-size:24px}
+.tile-body p {margin:3px 0 0;color:var(--muted);font-size:14px}
+.archive,.history-list {margin-top:26px}
+.archive .plant-grid {display:block}
+.archive .plant-tile {max-width:415px}
+.archive .tile-photo {display:none}
+.profile {background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(18px,3vw,34px);margin:12px 0 20px}
+.profile header {display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.profile-meta {gap:5px 12px;margin:7px 0 16px}
+.profile p,.review-body p,.winter p,.history-list p {max-width:76ch;overflow-wrap:anywhere}
+.profile .lineage {display:grid;grid-template-columns:auto 1fr;gap:5px 15px;margin:17px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+.lineage dt {font-weight:600}
+.lineage dd {margin:0}
+.back,.guide-link {display:inline-block;font-size:14px}
+.review-panel {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.review-panel.text-only {display:block}
+.review-photo {align-self:start;background:#e7eade;padding:15px}
+.review-photo a {display:block}
+.review-photo img {display:block;max-height:535px;max-width:100%;height:auto;width:auto;margin:auto;border-radius:4px}
+.review-body {padding:clamp(18px,3vw,32px)}
+.review-body h3,.winter h3 {font:400 24px/1.15 Georgia,serif;margin:3px 0 12px}
+.review-body ul,.winter ul,.care-entries {padding-left:20px}
+.review-body li,.care-entries li {margin:8px 0;overflow-wrap:anywhere}
+.guide-link {margin-top:12px}
+.record-date {gap:10px;color:var(--muted);font-size:14px;margin:0 0 9px}
+.care-batch,.winter details {padding:13px 0;border-top:1px solid var(--line)}
+.care-batch summary,.winter summary {cursor:pointer;color:var(--green);font-weight:600;padding:3px 0}
+.care-entries,.winter details p {margin:8px 0}
+.care-entries strong {font-weight:600}
+.winter {margin-top:36px}
+.collection-notice {padding:13px 16px;background:var(--sage);border-radius:7px}
+@media(max-width:720px) {.plant-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.review-panel{grid-template-columns:1fr}.review-photo img{max-height:410px}.tile-body{padding:11px}.tile-photo{height:145px}}
+@media(max-width:520px) {.collection-toolbar a{grid-column:1/-1;margin:0 auto 0 0}.tile-body h3{font-size:21px}.profile .lineage{grid-template-columns:1fr}.section-head{align-items:baseline}.tile-photo{height:120px}}
+@media(max-width:360px) {.collection-toolbar {grid-template-columns:minmax(0,1fr)}}
+
+.hub-links{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center}.collection-toolbar .hub-links a{margin:0}.guide-link+.guide-link{margin-left:16px}
+@media(max-width:620px){.hub-links{grid-column:1/-1}.masthead{align-items:flex-start;flex-direction:column;gap:8px}.masthead nav{flex-wrap:wrap}}
+
+.home-actions{margin:18px 0 5px}.home-actions a{font-size:15px;color:var(--green);text-underline-offset:3px}.home-actions a:first-child{padding:8px 13px;background:var(--green,#294d39);color:white;text-decoration:none;border-radius:5px}
+
+.masthead .owner-entry{font-size:.875rem;text-decoration:underline;text-underline-offset:3px}
