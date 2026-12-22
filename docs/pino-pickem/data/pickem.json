@@ -2,7 +2,7 @@
  "weeks": [
   {
    "week": 15,
-   "asOf": "2026-12-21T04:41:45.204Z",
+   "asOf": "2026-12-22T04:37:08.000Z",
    "games": [
     {
      "away": "SF",
@@ -108,6 +108,13 @@
      "winner": "DET",
      "pick": "MIN",
      "weight": 6
+    },
+    {
+     "away": "NE",
+     "home": "KC",
+     "winner": "NE",
+     "pick": "KC",
+     "weight": 14
     }
    ]
   },
