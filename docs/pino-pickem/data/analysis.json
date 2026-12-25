@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-22T15:09:12+00:00",
+ "generated": "2026-12-25T13:42:40+00:00",
  "engine": "sim/pino_sim.py",
  "season": {
   "totals": {
-   "finals": 224,
-   "correct": 150,
+   "finals": 225,
+   "correct": 151,
    "incorrect": 72,
    "ties": 2,
-   "points": 1407,
-   "max_points": 2016,
-   "accuracy": 0.675676,
-   "capture_rate": 0.697917,
-   "record": "150-72-2",
-   "weeks": 15
+   "points": 1423,
+   "max_points": 2032,
+   "accuracy": 0.67713,
+   "capture_rate": 0.700295,
+   "record": "151-72-2",
+   "weeks": 16
   },
   "by_weight": [
    {
@@ -152,12 +152,12 @@
    },
    {
     "weight": 16,
-    "correct": 9,
+    "correct": 10,
     "incorrect": 6,
     "ties": 0,
-    "points": 144,
-    "decided": 15,
-    "accuracy": 0.6
+    "points": 160,
+    "decided": 16,
+    "accuracy": 0.625
    }
   ],
   "weekly": [
@@ -385,6 +385,21 @@
     "complete_week": true,
     "cumulative_accuracy": 0.675676,
     "cumulative_points": 1407
+   },
+   {
+    "week": 16,
+    "asOf": "2026-12-25T13:42:01.000Z",
+    "finals": 1,
+    "correct": 1,
+    "incorrect": 0,
+    "ties": 0,
+    "points": 16,
+    "max_points": 16,
+    "capture_rate": 1.0,
+    "accuracy": 1.0,
+    "complete_week": false,
+    "cumulative_accuracy": 0.67713,
+    "cumulative_points": 1423
    }
   ]
  },
@@ -394,13 +409,13 @@
  },
  "market": {
   "week": 16,
-  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns, captured 2026-12-22 ~08:05 ET). TEN@LV, SF@KC, JAX@DAL, NYG@DET: book columns not on page, consensus moneyline used for both books.",
+  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns). Remaining games captured 2026-12-25 ~08:05 ET. HOU @ PHI is final (HOU 17, PHI 13); its listed lines are the pregame DraftKings and FanDuel prices captured 2026-12-22 ~08:05 ET.",
   "method": "Same-book pairs: each DraftKings and FanDuel pair is de-vigged proportionally, then the two books are averaged.",
   "games": [
    {
     "away": "HOU",
     "home": "PHI",
-    "final": false,
+    "final": true,
     "dk": {
      "away": -352,
      "home": 283,
@@ -427,237 +442,237 @@
     "home": "CHI",
     "final": false,
     "dk": {
-     "away": 159,
-     "home": -190,
-     "raw_away": 0.3861,
-     "raw_home": 0.655172,
-     "p_away": 0.370797,
-     "overround": 0.041273
+     "away": 152,
+     "home": -181,
+     "raw_away": 0.396825,
+     "raw_home": 0.644128,
+     "p_away": 0.381213,
+     "overround": 0.040954
     },
     "fd": {
-     "away": 168,
-     "home": -200,
-     "raw_away": 0.373134,
-     "raw_home": 0.666667,
-     "p_away": 0.358852,
-     "overround": 0.039801
+     "away": 146,
+     "home": -174,
+     "raw_away": 0.406504,
+     "raw_home": 0.635036,
+     "p_away": 0.390291,
+     "overround": 0.041541
     },
-    "p_away": 0.364824,
-    "p_home": 0.635176,
+    "p_away": 0.385752,
+    "p_home": 0.614248,
     "favorite": "CHI",
-    "p_favorite": 0.635176
+    "p_favorite": 0.614248
    },
    {
     "away": "BUF",
     "home": "DEN",
     "final": false,
     "dk": {
-     "away": -176,
+     "away": -177,
      "home": 148,
-     "raw_away": 0.637681,
+     "raw_away": 0.638989,
      "raw_home": 0.403226,
-     "p_away": 0.612621,
-     "overround": 0.040907
+     "p_away": 0.613107,
+     "overround": 0.042215
     },
     "fd": {
-     "away": -168,
-     "home": 142,
-     "raw_away": 0.626866,
-     "raw_home": 0.413223,
-     "p_away": 0.602704,
-     "overround": 0.040089
+     "away": -174,
+     "home": 146,
+     "raw_away": 0.635036,
+     "raw_home": 0.406504,
+     "p_away": 0.609709,
+     "overround": 0.041541
     },
-    "p_away": 0.607662,
-    "p_home": 0.392338,
+    "p_away": 0.611408,
+    "p_home": 0.388592,
     "favorite": "BUF",
-    "p_favorite": 0.607662
+    "p_favorite": 0.611408
    },
    {
     "away": "LA",
     "home": "SEA",
     "final": false,
     "dk": {
-     "away": 163,
-     "home": -195,
-     "raw_away": 0.380228,
-     "raw_home": 0.661017,
-     "p_away": 0.365167,
-     "overround": 0.041245
+     "away": 169,
+     "home": -202,
+     "raw_away": 0.371747,
+     "raw_home": 0.668874,
+     "p_away": 0.357236,
+     "overround": 0.040621
     },
     "fd": {
-     "away": 168,
-     "home": -200,
-     "raw_away": 0.373134,
-     "raw_home": 0.666667,
-     "p_away": 0.358852,
-     "overround": 0.039801
+     "away": 172,
+     "home": -205,
+     "raw_away": 0.367647,
+     "raw_home": 0.672131,
+     "p_away": 0.353582,
+     "overround": 0.039778
     },
-    "p_away": 0.362009,
-    "p_home": 0.637991,
+    "p_away": 0.355409,
+    "p_home": 0.644591,
     "favorite": "SEA",
-    "p_favorite": 0.637991
+    "p_favorite": 0.644591
    },
    {
     "away": "CIN",
     "home": "IND",
     "final": false,
     "dk": {
-     "away": -334,
-     "home": 269,
-     "raw_away": 0.769585,
-     "raw_home": 0.271003,
-     "p_away": 0.739568,
-     "overround": 0.040588
+     "away": -399,
+     "home": 315,
+     "raw_away": 0.799599,
+     "raw_home": 0.240964,
+     "p_away": 0.768429,
+     "overround": 0.040563
     },
     "fd": {
-     "away": -335,
-     "home": 270,
-     "raw_away": 0.770115,
-     "raw_home": 0.27027,
-     "p_away": 0.740221,
-     "overround": 0.040385
+     "away": -390,
+     "home": 310,
+     "raw_away": 0.795918,
+     "raw_home": 0.243902,
+     "p_away": 0.765438,
+     "overround": 0.039821
     },
-    "p_away": 0.739894,
-    "p_home": 0.260106,
+    "p_away": 0.766934,
+    "p_home": 0.233066,
     "favorite": "CIN",
-    "p_favorite": 0.739894
+    "p_favorite": 0.766934
    },
    {
     "away": "WAS",
     "home": "MIN",
     "final": false,
     "dk": {
-     "away": 248,
-     "home": -304,
-     "raw_away": 0.287356,
-     "raw_home": 0.752475,
-     "p_away": 0.276349,
-     "overround": 0.039832
+     "away": 265,
+     "home": -328,
+     "raw_away": 0.273973,
+     "raw_home": 0.766355,
+     "p_away": 0.263352,
+     "overround": 0.040328
     },
     "fd": {
-     "away": 280,
-     "home": -350,
-     "raw_away": 0.263158,
-     "raw_home": 0.777778,
-     "p_away": 0.252809,
-     "overround": 0.040936
+     "away": 270,
+     "home": -335,
+     "raw_away": 0.27027,
+     "raw_home": 0.770115,
+     "p_away": 0.259779,
+     "overround": 0.040385
     },
-    "p_away": 0.264579,
-    "p_home": 0.735421,
+    "p_away": 0.261566,
+    "p_home": 0.738434,
     "favorite": "MIN",
-    "p_favorite": 0.735421
+    "p_favorite": 0.738434
    },
    {
     "away": "CAR",
     "home": "PIT",
     "final": false,
     "dk": {
-     "away": -153,
-     "home": 129,
-     "raw_away": 0.604743,
-     "raw_home": 0.436681,
-     "p_away": 0.580688,
-     "overround": 0.041424
+     "away": -150,
+     "home": 126,
+     "raw_away": 0.6,
+     "raw_home": 0.442478,
+     "p_away": 0.575552,
+     "overround": 0.042478
     },
     "fd": {
-     "away": -164,
-     "home": 138,
-     "raw_away": 0.621212,
-     "raw_home": 0.420168,
-     "p_away": 0.596528,
-     "overround": 0.04138
+     "away": -154,
+     "home": 130,
+     "raw_away": 0.606299,
+     "raw_home": 0.434783,
+     "p_away": 0.582374,
+     "overround": 0.041082
     },
-    "p_away": 0.588608,
-    "p_home": 0.411392,
+    "p_away": 0.578963,
+    "p_home": 0.421037,
     "favorite": "CAR",
-    "p_favorite": 0.588608
+    "p_favorite": 0.578963
    },
    {
     "away": "NE",
     "home": "NYJ",
     "final": false,
     "dk": {
-     "away": 103,
-     "home": -122,
-     "raw_away": 0.492611,
-     "raw_home": 0.54955,
-     "p_away": 0.472682,
-     "overround": 0.04216
+     "away": 126,
+     "home": -149,
+     "raw_away": 0.442478,
+     "raw_home": 0.598394,
+     "p_away": 0.425103,
+     "overround": 0.040871
     },
     "fd": {
-     "away": 110,
-     "home": -130,
-     "raw_away": 0.47619,
-     "raw_home": 0.565217,
-     "p_away": 0.457256,
-     "overround": 0.041408
+     "away": 124,
+     "home": -146,
+     "raw_away": 0.446429,
+     "raw_home": 0.593496,
+     "p_away": 0.429289,
+     "overround": 0.039925
     },
-    "p_away": 0.464969,
-    "p_home": 0.535031,
+    "p_away": 0.427196,
+    "p_home": 0.572804,
     "favorite": "NYJ",
-    "p_favorite": 0.535031
+    "p_favorite": 0.572804
    },
    {
     "away": "CLE",
     "home": "BAL",
     "final": false,
     "dk": {
-     "away": 122,
-     "home": -144,
-     "raw_away": 0.45045,
-     "raw_home": 0.590164,
-     "p_away": 0.43287,
-     "overround": 0.040614
+     "away": 135,
+     "home": -160,
+     "raw_away": 0.425532,
+     "raw_home": 0.615385,
+     "p_away": 0.408805,
+     "overround": 0.040917
     },
     "fd": {
-     "away": 120,
-     "home": -142,
-     "raw_away": 0.454545,
-     "raw_home": 0.586777,
-     "p_away": 0.436508,
-     "overround": 0.041322
+     "away": 134,
+     "home": -158,
+     "raw_away": 0.42735,
+     "raw_home": 0.612403,
+     "p_away": 0.411011,
+     "overround": 0.039754
     },
-    "p_away": 0.434689,
-    "p_home": 0.565311,
+    "p_away": 0.409908,
+    "p_home": 0.590092,
     "favorite": "BAL",
-    "p_favorite": 0.565311
+    "p_favorite": 0.590092
    },
    {
     "away": "TB",
     "home": "ATL",
     "final": false,
     "dk": {
-     "away": -159,
-     "home": 134,
-     "raw_away": 0.6139,
-     "raw_home": 0.42735,
-     "p_away": 0.589579,
-     "overround": 0.04125
+     "away": -152,
+     "home": 129,
+     "raw_away": 0.603175,
+     "raw_home": 0.436681,
+     "p_away": 0.580056,
+     "overround": 0.039856
     },
     "fd": {
-     "away": -168,
-     "home": 140,
-     "raw_away": 0.626866,
-     "raw_home": 0.416667,
-     "p_away": 0.600715,
-     "overround": 0.043532
+     "away": -154,
+     "home": 130,
+     "raw_away": 0.606299,
+     "raw_home": 0.434783,
+     "p_away": 0.582374,
+     "overround": 0.041082
     },
-    "p_away": 0.595147,
-    "p_home": 0.404853,
+    "p_away": 0.581215,
+    "p_home": 0.418785,
     "favorite": "TB",
-    "p_favorite": 0.595147
+    "p_favorite": 0.581215
    },
    {
     "away": "LAC",
     "home": "MIA",
     "final": false,
     "dk": {
-     "away": -220,
-     "home": 183,
-     "raw_away": 0.6875,
-     "raw_home": 0.353357,
-     "p_away": 0.660513,
-     "overround": 0.040857
+     "away": -209,
+     "home": 174,
+     "raw_away": 0.676375,
+     "raw_home": 0.364964,
+     "p_away": 0.649525,
+     "overround": 0.041339
     },
     "fd": {
      "away": -220,
@@ -667,35 +682,35 @@
      "p_away": 0.661304,
      "overround": 0.039613
     },
-    "p_away": 0.660909,
-    "p_home": 0.339091,
+    "p_away": 0.655414,
+    "p_home": 0.344586,
     "favorite": "LAC",
-    "p_favorite": 0.660909
+    "p_favorite": 0.655414
    },
    {
     "away": "ARI",
     "home": "NO",
     "final": false,
     "dk": {
-     "away": 219,
-     "home": -267,
-     "raw_away": 0.31348,
-     "raw_home": 0.72752,
-     "p_away": 0.301133,
-     "overround": 0.041
+     "away": 233,
+     "home": -285,
+     "raw_away": 0.3003,
+     "raw_home": 0.74026,
+     "p_away": 0.288595,
+     "overround": 0.04056
     },
     "fd": {
-     "away": 240,
-     "home": -295,
-     "raw_away": 0.294118,
-     "raw_home": 0.746835,
-     "p_away": 0.282546,
-     "overround": 0.040953
+     "away": 235,
+     "home": -290,
+     "raw_away": 0.298507,
+     "raw_home": 0.74359,
+     "p_away": 0.286449,
+     "overround": 0.042097
     },
-    "p_away": 0.29184,
-    "p_home": 0.70816,
+    "p_away": 0.287522,
+    "p_home": 0.712478,
     "favorite": "NO",
-    "p_favorite": 0.70816
+    "p_favorite": 0.712478
    },
    {
     "away": "TEN",
@@ -710,17 +725,17 @@
      "overround": 0.041082
     },
     "fd": {
-     "away": 130,
-     "home": -154,
-     "raw_away": 0.434783,
-     "raw_home": 0.606299,
-     "p_away": 0.417626,
-     "overround": 0.041082
+     "away": 126,
+     "home": -148,
+     "raw_away": 0.442478,
+     "raw_home": 0.596774,
+     "p_away": 0.425766,
+     "overround": 0.039252
     },
-    "p_away": 0.417626,
-    "p_home": 0.582374,
+    "p_away": 0.421696,
+    "p_home": 0.578304,
     "favorite": "LV",
-    "p_favorite": 0.582374
+    "p_favorite": 0.578304
    },
    {
     "away": "SF",
@@ -728,79 +743,78 @@
     "final": false,
     "dk": {
      "away": -177,
-     "home": 148,
+     "home": 149,
      "raw_away": 0.638989,
-     "raw_home": 0.403226,
-     "p_away": 0.613107,
-     "overround": 0.042215
+     "raw_home": 0.401606,
+     "p_away": 0.614061,
+     "overround": 0.040596
     },
     "fd": {
-     "away": -177,
-     "home": 148,
-     "raw_away": 0.638989,
-     "raw_home": 0.403226,
-     "p_away": 0.613107,
-     "overround": 0.042215
+     "away": -180,
+     "home": 152,
+     "raw_away": 0.642857,
+     "raw_home": 0.396825,
+     "p_away": 0.618321,
+     "overround": 0.039683
     },
-    "p_away": 0.613107,
-    "p_home": 0.386893,
+    "p_away": 0.616191,
+    "p_home": 0.383809,
     "favorite": "SF",
-    "p_favorite": 0.613107
+    "p_favorite": 0.616191
    },
    {
     "away": "JAX",
     "home": "DAL",
     "final": false,
     "dk": {
-     "away": -207,
-     "home": 173,
-     "raw_away": 0.674267,
-     "raw_home": 0.3663,
-     "p_away": 0.64798,
-     "overround": 0.040567
+     "away": -204,
+     "home": 171,
+     "raw_away": 0.671053,
+     "raw_home": 0.369004,
+     "p_away": 0.645208,
+     "overround": 0.040056
     },
     "fd": {
-     "away": -207,
-     "home": 173,
-     "raw_away": 0.674267,
-     "raw_home": 0.3663,
-     "p_away": 0.64798,
-     "overround": 0.040567
+     "away": -220,
+     "home": 180,
+     "raw_away": 0.6875,
+     "raw_home": 0.357143,
+     "p_away": 0.65812,
+     "overround": 0.044643
     },
-    "p_away": 0.64798,
-    "p_home": 0.35202,
+    "p_away": 0.651664,
+    "p_home": 0.348336,
     "favorite": "JAX",
-    "p_favorite": 0.64798
+    "p_favorite": 0.651664
    },
    {
     "away": "NYG",
     "home": "DET",
     "final": false,
     "dk": {
-     "away": 222,
-     "home": -271,
-     "raw_away": 0.310559,
-     "raw_home": 0.730458,
-     "p_away": 0.298323,
-     "overround": 0.041017
+     "away": 224,
+     "home": -273,
+     "raw_away": 0.308642,
+     "raw_home": 0.731903,
+     "p_away": 0.296616,
+     "overround": 0.040545
     },
     "fd": {
-     "away": 222,
-     "home": -271,
-     "raw_away": 0.310559,
-     "raw_home": 0.730458,
-     "p_away": 0.298323,
-     "overround": 0.041017
+     "away": 225,
+     "home": -275,
+     "raw_away": 0.307692,
+     "raw_home": 0.733333,
+     "p_away": 0.295567,
+     "overround": 0.041026
     },
-    "p_away": 0.298323,
-    "p_home": 0.701677,
+    "p_away": 0.296091,
+    "p_home": 0.703909,
     "favorite": "DET",
-    "p_favorite": 0.701677
+    "p_favorite": 0.703909
    }
   ],
-  "remaining_games": 16,
+  "remaining_games": 15,
   "open_weights": [
-   16,
    15,
    14,
    13,
@@ -817,7 +831,7 @@
    2,
    1
   ],
-  "market_baseline_expected_points_remaining": 92.291349,
+  "market_baseline_expected_points_remaining": 80.718054,
   "market_baseline_note": "Expected points of picking every market favourite with weights ranked by win probability. Not Erik's card."
  },
  "simulation": {
@@ -947,7 +961,7 @@
     "mc_95_half_width": 0.002336
    }
   },
-  "card_evaluated": "market baseline card for NFL Week 16 (not yet submitted or confirmed on CBS), evaluated before any Week 16 game; starting points are the final CBS season totals after NFL Week 15",
+  "card_evaluated": "market baseline card for NFL Week 16 (not yet submitted or confirmed on CBS), evaluated before any Week 16 game; starting points are the final CBS season totals after NFL Week 15. This Monte Carlo table is that 2026-12-22 pregame run. A later exact-weights simulation on 2026-12-25 08:05 ET, after HOU 17 - PHI 13, is not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders.",
   "standings_input": "final CBS grid pasted by Erik, 2026-12-22 09:57 ET (45 entrants, final season totals after NFL Week 15; Erik 1,408, 3rd)",
   "prizes": {
    "entry_fee": 150,
