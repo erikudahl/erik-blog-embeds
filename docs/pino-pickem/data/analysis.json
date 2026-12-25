@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-25T13:42:40+00:00",
+ "generated": "2026-12-25T21:41:08+00:00",
  "engine": "sim/pino_sim.py",
  "season": {
   "totals": {
-   "finals": 225,
-   "correct": 151,
+   "finals": 226,
+   "correct": 152,
    "incorrect": 72,
    "ties": 2,
-   "points": 1423,
-   "max_points": 2032,
-   "accuracy": 0.67713,
-   "capture_rate": 0.700295,
-   "record": "151-72-2",
+   "points": 1431,
+   "max_points": 2040,
+   "accuracy": 0.678571,
+   "capture_rate": 0.701471,
+   "record": "152-72-2",
    "weeks": 16
   },
   "by_weight": [
@@ -80,12 +80,12 @@
    },
    {
     "weight": 8,
-    "correct": 12,
+    "correct": 13,
     "incorrect": 3,
     "ties": 0,
-    "points": 96,
-    "decided": 15,
-    "accuracy": 0.8
+    "points": 104,
+    "decided": 16,
+    "accuracy": 0.8125
    },
    {
     "weight": 9,
@@ -388,18 +388,18 @@
    },
    {
     "week": 16,
-    "asOf": "2026-12-25T13:42:01.000Z",
-    "finals": 1,
-    "correct": 1,
+    "asOf": "2026-12-25T21:41:08.000Z",
+    "finals": 2,
+    "correct": 2,
     "incorrect": 0,
     "ties": 0,
-    "points": 16,
-    "max_points": 16,
+    "points": 24,
+    "max_points": 24,
     "capture_rate": 1.0,
     "accuracy": 1.0,
     "complete_week": false,
-    "cumulative_accuracy": 0.67713,
-    "cumulative_points": 1423
+    "cumulative_accuracy": 0.678571,
+    "cumulative_points": 1431
    }
   ]
  },
@@ -409,7 +409,7 @@
  },
  "market": {
   "week": 16,
-  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns). Remaining games captured 2026-12-25 ~08:05 ET. HOU @ PHI is final (HOU 17, PHI 13); its listed lines are the pregame DraftKings and FanDuel prices captured 2026-12-22 ~08:05 ET.",
+  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns). Remaining games captured 2026-12-25 ~08:05 ET. HOU @ PHI is final (HOU 17, PHI 13) and GB @ CHI is final (CHI 21, GB 19); their listed lines are the pregame DraftKings and FanDuel prices captured before those games.",
   "method": "Same-book pairs: each DraftKings and FanDuel pair is de-vigged proportionally, then the two books are averaged.",
   "games": [
    {
@@ -440,7 +440,7 @@
    {
     "away": "GB",
     "home": "CHI",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 152,
      "home": -181,
@@ -813,7 +813,7 @@
     "p_favorite": 0.703909
    }
   ],
-  "remaining_games": 15,
+  "remaining_games": 14,
   "open_weights": [
    15,
    14,
@@ -822,7 +822,6 @@
    11,
    10,
    9,
-   8,
    7,
    6,
    5,
@@ -831,7 +830,7 @@
    2,
    1
   ],
-  "market_baseline_expected_points_remaining": 80.718054,
+  "market_baseline_expected_points_remaining": 75.802127,
   "market_baseline_note": "Expected points of picking every market favourite with weights ranked by win probability. Not Erik's card."
  },
  "simulation": {
@@ -961,7 +960,7 @@
     "mc_95_half_width": 0.002336
    }
   },
-  "card_evaluated": "market baseline card for NFL Week 16 (not yet submitted or confirmed on CBS), evaluated before any Week 16 game; starting points are the final CBS season totals after NFL Week 15. This Monte Carlo table is that 2026-12-22 pregame run. A later exact-weights simulation on 2026-12-25 08:05 ET, after HOU 17 - PHI 13, is not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders.",
+  "card_evaluated": "market baseline card for NFL Week 16 (not yet submitted or confirmed on CBS), evaluated before any Week 16 game; starting points are the final CBS season totals after NFL Week 15. This Monte Carlo table is that 2026-12-22 pregame run. A later exact-weights simulation on 2026-12-25 08:05 ET, after HOU 17 - PHI 13, is not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders. A later exact-weights simulation on 2026-12-25 13:35 ET, while GB @ CHI was in progress, is also not substituted here for the same reason.",
   "standings_input": "final CBS grid pasted by Erik, 2026-12-22 09:57 ET (45 entrants, final season totals after NFL Week 15; Erik 1,408, 3rd)",
   "prizes": {
    "entry_fee": 150,
