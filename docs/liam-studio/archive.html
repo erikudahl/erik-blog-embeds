@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
-    <meta name="liam-catalog" content="./youtube-catalog.json" />
+    <meta name="liam-catalog" content="https://erik-blog-project-feeds.erik-udahl.chatgpt.site/liam/youtube-catalog.json" />
     <title>Liam Pecararo | Reel Room</title>
     <style>
       :root {
@@ -709,6 +709,8 @@
       }
       function seasonFor(v) {
         if (v.kind === "Multi-season archive") return "2022–2026";
+        if (v.playlistIds.includes("PLY2BFm47HhEA")) return "2026–27";
+        if (v.playlistIds.includes("PLNYuR40fZq_k")) return "2025–26";
         const names = v.playlistIds.map(
           (id) => catalog.playlists.find((p) => p.id === id)?.title || "",
         );
