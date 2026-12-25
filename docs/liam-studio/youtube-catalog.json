@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-08T05:22:52+00:00",
+  "checkedAt": "2026-12-25T23:57:13+00:00",
   "channel": {
     "id": "UCo3xMkENHySBagcDI-CTSiw",
     "url": "https://www.youtube.com/@erikdoesai",
     "uploadsPlaylistUrl": "https://www.youtube.com/playlist?list=UUo3xMkENHySBagcDI-CTSiw",
-    "publicUploadCount": 43,
-    "otherPublicUploadCount": 3
+    "publicUploadCount": 59,
+    "otherPublicUploadCount": 7
   },
   "playlists": [
     {
       "id": "PLNYuR40fZq_k",
-      "title": "Liam Pecararo | 2025–26 Playoffs | Game Highlights",
+      "title": "Hockey highlights: 2025–26 playoffs",
       "url": "https://www.youtube.com/playlist?list=PLNYuR40fZq_k",
       "description": "Individual game highlights of Liam Pecararo from the 2025–26 playoffs with HC Slovan Bratislava, including the semifinals against HC Košice and the finals against HK Nitra.\n\nVideos are arranged chronologically so viewers can follow the playoff run. These edits feature selected plays and do not show every shift. The playlist contains available highlight packages and does not represent every playoff game.\n\nBEHIND THE HIGHLIGHTS\nThese videos are part of an ongoing AI-assisted project combining footage research, play verification, editing, and human review. Read how I built the workflow:\nhttps://erik.blog/ai-hockey-highlight-system-liam-pecararo/\n\nFollow along on X:\nhttps://x.com/erik_udahl",
       "count": 11,
@@ -30,7 +30,7 @@
     },
     {
       "id": "PLNS-alYd-4bw",
-      "title": "Liam Pecararo | Season Reels | 2022–2026",
+      "title": "Hockey season reels, 2022–2026",
       "url": "https://www.youtube.com/playlist?list=PLNS-alYd-4bw",
       "description": "Liam Pecararo goals-and-assists compilations from the 2022–23, 2023–24, 2024–25, and 2025–26 seasons. Individual season reels appear newest first, followed by the combined available archive.\n\nThe combined archive includes footage from the individual season reels and provides an alternative way to watch the collection. Coverage reflects the footage available and does not include every career goal or assist.\n\nBEHIND THE HIGHLIGHTS\nThese videos are part of an ongoing AI-assisted project combining footage research, play verification, editing, and human review. Read how I built the workflow:\nhttps://erik.blog/ai-hockey-highlight-system-liam-pecararo/\n\nFollow along on X:\nhttps://x.com/erik_udahl",
       "count": 5,
@@ -44,11 +44,23 @@
     },
     {
       "id": "PLY2BFm47HhEA",
-      "title": "Liam Pecararo | 2026–27 Regular Season | Game Highlights",
+      "title": "Hockey highlights: 2026–27 season",
       "url": "https://www.youtube.com/playlist?list=PLY2BFm47HhEA",
       "description": "Individual game highlights of Liam Pecararo from the 2026–27 regular season, arranged by game date with the most recent first. Video titles identify the game date, opponent, and featured contribution.\n\nNew highlights will be added as they become available. This playlist contains available highlight packages and does not represent every game played.\n\nBEHIND THE HIGHLIGHTS\nThese videos are part of an ongoing AI-assisted project combining footage research, play verification, editing, and human review. Read how I built the workflow:\nhttps://erik.blog/ai-hockey-highlight-system-liam-pecararo/\n\nFollow along on X:\nhttps://x.com/erik_udahl",
-      "count": 22,
+      "count": 34,
       "videoIds": [
+        "NMwUGbn1MU8",
+        "Y7Srz7dQ2sE",
+        "UqJqgiHXd78",
+        "VKQ2ff8BEUs",
+        "AZb-CQfqPw8",
+        "k1eKc7bMuKw",
+        "3Pq8_K-mrLU",
+        "ez-tSj4nzRQ",
+        "MsoLaoHUYwQ",
+        "ypEULNXTPD4",
+        "zDR8I1AUnnQ",
+        "NpaQuKgo1Dw",
         "5xIXCPlezeE",
         "2dPqFtAsLXo",
         "_GtASOlrfwU",
@@ -75,11 +87,23 @@
     },
     {
       "id": "PLGuiakhiRQis",
-      "title": "Liam Pecararo | All Highlights & Reels",
+      "title": "All hockey highlights and reels",
       "url": "https://www.youtube.com/playlist?list=PLGuiakhiRQis",
       "description": "Browse the full collection of Liam Pecararo videos on this channel, including individual game highlights, season goals-and-assists reels, playoff highlights, the professional highlight reel, and the combined available archive.\n\nSome footage appears in more than one compilation. For focused viewing, use the current-season, season-reel, and playoff playlists featured on the channel’s Home page.\n\nBEHIND THE HIGHLIGHTS\nThese videos are part of an ongoing AI-assisted project combining footage research, play verification, editing, and human review. Read how I built the workflow:\nhttps://erik.blog/ai-hockey-highlight-system-liam-pecararo/\n\nFollow along on X:\nhttps://x.com/erik_udahl",
-      "count": 39,
+      "count": 51,
       "videoIds": [
+        "NMwUGbn1MU8",
+        "Y7Srz7dQ2sE",
+        "UqJqgiHXd78",
+        "VKQ2ff8BEUs",
+        "AZb-CQfqPw8",
+        "k1eKc7bMuKw",
+        "3Pq8_K-mrLU",
+        "ez-tSj4nzRQ",
+        "MsoLaoHUYwQ",
+        "ypEULNXTPD4",
+        "zDR8I1AUnnQ",
+        "NpaQuKgo1Dw",
         "5xIXCPlezeE",
         "2dPqFtAsLXo",
         "_GtASOlrfwU",
@@ -734,6 +758,259 @@
       "watchUrl": "https://www.youtube.com/watch?v=1odeN5XxsNE",
       "embedUrl": "https://www.youtube-nocookie.com/embed/1odeN5XxsNE",
       "thumbnailUrl": "https://i.ytimg.com/vi/1odeN5XxsNE/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "NMwUGbn1MU8",
+      "title": "Liam Pecararo Breaks Away in Nitra",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T23:04:16-08:00",
+      "durationSeconds": 13,
+      "description": "Liam Pecararo gets in alone, but Matt Jurusik closes the five-hole in Nitra. Watch the full game edit in the related video.\n\nHC Slovan Bratislava at HK Nitra | 2026-12-18 | Tipsport Aréna, Nitra, Slovakia\n2026–27 Tipsport liga regular season · Round 28\nGame totals | 0 G · 1 A · 1 P · 3 shots on goal · 18:17 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=f_F5wQlsJ_4\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/_/match/160117/overview\n\nLiam Studio · https://erik.blog/liam-studio/\n\n#LiamPecararo #HCSlovan #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/NMwUGbn1MU8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/NMwUGbn1MU8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NMwUGbn1MU8/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "Y7Srz7dQ2sE",
+      "title": "Liam Pecararo Sets Up Samuel Buček in Nitra",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T23:04:01-08:00",
+      "durationSeconds": 18,
+      "description": "Liam Pecararo keeps the play alive at the blue line. Samuel Buček makes it 2–0 in Nitra. Watch the full game edit in the related video.\n\nHC Slovan Bratislava at HK Nitra | 2026-12-18 | Tipsport Aréna, Nitra, Slovakia\n2026–27 Tipsport liga regular season · Round 28\nGame totals | 0 G · 1 A · 1 P · 3 shots on goal · 18:17 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=f_F5wQlsJ_4\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/_/match/160117/overview\n\nLiam Studio · https://erik.blog/liam-studio/\n\n#LiamPecararo #HCSlovan #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/Y7Srz7dQ2sE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Y7Srz7dQ2sE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Y7Srz7dQ2sE/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "UqJqgiHXd78",
+      "title": "Liam Pecararo Works the Power Play vs. Žilina",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T23:03:43-08:00",
+      "durationSeconds": 16,
+      "description": "Liam Pecararo tries the seam on the power play. Seconds later, Ryan Dmowski hits the post against Žilina. Watch the full game edit in the related video.\n\nHC Slovan Bratislava vs. Vlci Žilina | 2026-12-13 | TIPOS ARENA, Bratislava, Slovakia\n2026–27 Tipsport liga regular season · Round 18\nGame totals | 1 G · 0 A · 1 P · 3 shots on goal · 20:51 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=xrk6Gw9b87E\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/159955/overview\n\nLiam Studio · https://erik.blog/liam-studio/\n\n#LiamPecararo #HCSlovan #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/UqJqgiHXd78",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UqJqgiHXd78",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UqJqgiHXd78/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "VKQ2ff8BEUs",
+      "title": "Liam Pecararo Ties It with Goal No. 10 vs. Žilina",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T23:03:28-08:00",
+      "durationSeconds": 17,
+      "description": "Ryan Dmowski finds Liam Pecararo in the slot. Goal No. 10 ties it against Žilina. Watch the full game edit in the related video.\n\nHC Slovan Bratislava vs. Vlci Žilina | 2026-12-13 | TIPOS ARENA, Bratislava, Slovakia\n2026–27 Tipsport liga regular season · Round 18\nGame totals | 1 G · 0 A · 1 P · 3 shots on goal · 20:51 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=xrk6Gw9b87E\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/159955/overview\n\nLiam Studio · https://erik.blog/liam-studio/\n\n#LiamPecararo #HCSlovan #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/VKQ2ff8BEUs",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/VKQ2ff8BEUs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VKQ2ff8BEUs/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "AZb-CQfqPw8",
+      "title": "Liam Pecararo Makes It 3–0 Against Poprad",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T23:03:05-08:00",
+      "durationSeconds": 19,
+      "description": "Liam Pecararo picks up the loose puck in front and goes under the bar for a 3–0 lead. Watch the full game edit in the related video.\n\nHC Slovan Bratislava vs. HK Poprad | 2026-12-15 | TIPOS ARENA, Bratislava, Slovakia\n2026–27 Tipsport liga regular season · Round 27\nGame totals | 2 G · 1 A · 3 P · 3 shots on goal · 16:25 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=j9HIOu1YyvE\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/160009/overview\n\nLiam Studio · https://erik.blog/liam-studio/\n\n#LiamPecararo #HCSlovan #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/AZb-CQfqPw8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/AZb-CQfqPw8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AZb-CQfqPw8/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "k1eKc7bMuKw",
+      "title": "Liam Pecararo Finds Ryan Dmowski Across the Crease vs. Poprad",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T23:02:50-08:00",
+      "durationSeconds": 18,
+      "description": "Liam Pecararo finds Ryan Dmowski at the far post to make it 2–0 against Poprad. Watch the full game edit in the related video.\n\nHC Slovan Bratislava vs. HK Poprad | 2026-12-15 | TIPOS ARENA, Bratislava, Slovakia\n2026–27 Tipsport liga regular season · Round 27\nGame totals | 2 G · 1 A · 3 P · 3 shots on goal · 16:25 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=j9HIOu1YyvE\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/160009/overview\n\nLiam Studio · https://erik.blog/liam-studio/\n\n#LiamPecararo #HCSlovan #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/k1eKc7bMuKw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/k1eKc7bMuKw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/k1eKc7bMuKw/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "3Pq8_K-mrLU",
+      "title": "Liam Pecararo Wins It 14 Seconds into OT vs. Poprad",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T23:02:29-08:00",
+      "durationSeconds": 24,
+      "description": "Poprad erased a three-goal lead. Liam Pecararo needed just 14 seconds of overtime to win it, 4–3. Watch the full game edit in the related video.\n\nHC Slovan Bratislava vs. HK Poprad | 2026-12-15 | TIPOS ARENA, Bratislava, Slovakia\n2026–27 Tipsport liga regular season · Round 27\nGame totals | 2 G · 1 A · 3 P · 3 shots on goal · 16:25 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=j9HIOu1YyvE\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/160009/overview\n\nLiam Studio · https://erik.blog/liam-studio/\n\n#LiamPecararo #HCSlovan #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/3Pq8_K-mrLU",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/3Pq8_K-mrLU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3Pq8_K-mrLU/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "ez-tSj4nzRQ",
+      "title": "Liam Pecararo #39 | 2026-12-18 | at HK Nitra | Assist & Breakaway",
+      "kind": "Game highlights",
+      "format": "Video",
+      "gameDate": "2026-12-18",
+      "publishedAt": "2026-12-19T23:01:05-08:00",
+      "durationSeconds": 27,
+      "description": "Pecararo gets a breakaway and later sets up Samuel Buček at 36:37. Slovan wins 3–2 in Nitra for its tenth straight victory.\n\nHC Slovan Bratislava at HK Nitra | 2026-12-18 | Tipsport Aréna, Nitra, Slovakia\n2026–27 Tipsport liga regular season · Round 28\nGame totals | 0 G · 1 A · 1 P · 3 shots on goal · 18:17 TOI\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nSelected plays from the league recap. Original Slovak commentary.\nLiam Studio · https://erik.blog/liam-studio/\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=f_F5wQlsJ_4\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/_/match/160117/overview\n\nBehind the highlights\nhttps://erik.blog/ai-hockey-highlight-system-liam-pecararo/\nhttps://x.com/erik_udahl\n\n#LiamPecararo #HCSlovan #HockeyHighlights",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/watch?v=ez-tSj4nzRQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ez-tSj4nzRQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ez-tSj4nzRQ/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "MsoLaoHUYwQ",
+      "title": "Liam Pecararo #39 | 2026-12-13 | vs. Vlci Žilina | Tying Goal & Power Play",
+      "kind": "Game highlights",
+      "format": "Video",
+      "gameDate": "2026-12-13",
+      "publishedAt": "2026-12-19T23:00:22-08:00",
+      "durationSeconds": 29,
+      "description": "Pecararo ties the game from the slot at 36:59. His tenth goal of the season helps Slovan beat Žilina 3–1.\n\nHC Slovan Bratislava vs. Vlci Žilina | 2026-12-13 | TIPOS ARENA, Bratislava, Slovakia\n2026–27 Tipsport liga regular season · Round 18\nGame totals | 1 G · 0 A · 1 P · 3 shots on goal · 20:51 TOI\n\nThrough this game | 23 GP · 10 G · 20 A · 30 P\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\nSelected plays from the league recap. Original Slovak commentary.\nLiam Studio · https://erik.blog/liam-studio/\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=xrk6Gw9b87E\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/159955/overview\n\nBehind the highlights\nhttps://erik.blog/ai-hockey-highlight-system-liam-pecararo/\nhttps://x.com/erik_udahl\n\n#LiamPecararo #HCSlovan #HockeyHighlights",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/watch?v=MsoLaoHUYwQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/MsoLaoHUYwQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/MsoLaoHUYwQ/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "ypEULNXTPD4",
+      "title": "Liam Pecararo #39 | 2026-12-15 | vs. HK Poprad | 2 Goals, 1 Assist & OT Winner",
+      "kind": "Game highlights",
+      "format": "Video",
+      "gameDate": "2026-12-15",
+      "publishedAt": "2026-12-19T22:59:34-08:00",
+      "durationSeconds": 53,
+      "description": "Pecararo sets up Ryan Dmowski, scores in the first period and wins it 14 seconds into overtime after Poprad rallies from 3–0 down. Slovan wins 4–3.\n\nHC Slovan Bratislava vs. HK Poprad | 2026-12-15 | TIPOS ARENA, Bratislava, Slovakia\n2026–27 Tipsport liga regular season · Round 27\nGame totals | 2 G · 1 A · 3 P · 3 shots on goal · 16:25 TOI\n\nThrough this game | 24 GP · 12 G · 21 A · 33 P\n\nThrough December 18, 2026 | 25 GP · 12 G · 22 A · 34 P · 1.36 P/GP\nTied for third in 2026–27 Tipsport liga regular-season points.\n\n00:00 Assist to Ryan Dmowski  ·  2–0\n00:14 First-period goal  ·  3–0\n00:29 Overtime winner  ·  4–3\n\nSelected plays from the league recap. Original Slovak commentary.\nLiam Studio · https://erik.blog/liam-studio/\n\nFootage · Tipsport liga / JOJ Šport\nhttps://www.youtube.com/watch?v=j9HIOu1YyvE\nOfficial game sheet · https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/160009/overview\n\nBehind the highlights\nhttps://erik.blog/ai-hockey-highlight-system-liam-pecararo/\nhttps://x.com/erik_udahl\n\n#LiamPecararo #HCSlovan #HockeyHighlights",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Assist to Ryan Dmowski  ·  2–0"
+        },
+        {
+          "start": 14,
+          "title": "First-period goal  ·  3–0"
+        },
+        {
+          "start": 29,
+          "title": "Overtime winner  ·  4–3"
+        }
+      ],
+      "watchUrl": "https://www.youtube.com/watch?v=ypEULNXTPD4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ypEULNXTPD4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ypEULNXTPD4/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "zDR8I1AUnnQ",
+      "title": "Liam Pecararo Sends Ryan Dmowski Down the Wing at Zvolen",
+      "kind": "Short",
+      "format": "Short",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T21:32:21-08:00",
+      "durationSeconds": 10,
+      "description": "Liam Pecararo moves the puck early in the first period. Ryan Dmowski takes it down the wing and fires just wide of Lukáš Klimeš’s net. Pecararo logged 16:05 in Slovan’s 4–2 win at HKM Zvolen.\n\nDecember 6, 2026 | TIPOSBET ARENA Zvolen, Zvolen, Slovakia\nThrough Dec. 6: 22 GP, 9 G, 20 A, 29 P. Tied for third in league scoring.\n\nTap the related video for the full game edit.\nLiam Studio: https://erik.blog/liam-studio/\nSource footage: https://www.youtube.com/watch?v=W2v3qqdfjkQ\n\n#LiamPecararo #SlovanBratislava #HockeyShorts",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/shorts/zDR8I1AUnnQ",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zDR8I1AUnnQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zDR8I1AUnnQ/hqdefault.jpg",
+      "playability": "OK",
+      "embedAllowed": true
+    },
+    {
+      "id": "NpaQuKgo1Dw",
+      "title": "Liam Pecararo | Rush Feed to Ryan Dmowski at Zvolen | Selected Plays",
+      "kind": "Game highlights",
+      "format": "Video",
+      "gameDate": null,
+      "publishedAt": "2026-12-19T21:30:58-08:00",
+      "durationSeconds": 14,
+      "description": "Liam Pecararo moves the puck to Ryan Dmowski in the first period. Dmowski accelerates down the wing and shoots just wide of Lukáš Klimeš. Slovan won 4–2. Pecararo logged 16:05 and finished with zero points.\n\nThrough 2026-12-06: 22 GP, 9 G, 20 A, 29 PTS. Tied 3rd in Tipsport liga points.\n2026–27 regular season | TIPOSBET ARENA Zvolen, Slovakia\nSelected plays from the Tipsport liga recap: https://www.youtube.com/watch?v=W2v3qqdfjkQ\nGame sheet: https://www.hcslovan.sk/sk/stats/matches/1197/tipsport-liga/match/160069/overview\n\nBehind the highlights: https://erik.blog/ai-hockey-highlight-system-liam-pecararo/\nProject updates: https://x.com/erik_udahl\n\n#LiamPecararo #HCSlovanBratislava #HockeyHighlights",
+      "playlistIds": [
+        "PLY2BFm47HhEA",
+        "PLGuiakhiRQis"
+      ],
+      "chapters": [],
+      "watchUrl": "https://www.youtube.com/watch?v=NpaQuKgo1Dw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/NpaQuKgo1Dw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NpaQuKgo1Dw/hqdefault.jpg",
       "playability": "OK",
       "embedAllowed": true
     },
