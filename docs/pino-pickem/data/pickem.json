@@ -2,7 +2,7 @@
  "weeks": [
   {
    "week": 16,
-   "asOf": "2026-12-26T01:42:39.000Z",
+   "asOf": "2026-12-26T04:37:31.000Z",
    "games": [
     {
      "away": "HOU",
@@ -24,6 +24,13 @@
      "winner": "BUF",
      "pick": "BUF",
      "weight": 6
+    },
+    {
+     "away": "LAR",
+     "home": "SEA",
+     "winner": "SEA",
+     "pick": "SEA",
+     "weight": 9
     }
    ]
   },

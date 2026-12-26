@@ -1,16 +1,16 @@
 {
- "snapshot": "2026-12-25 17:43 ET",
+ "snapshot": "2026-12-25 20:36 ET",
  "week": 17,
- "status": "Week 17 live, 3 of 16 games final: HOU 17 - PHI 13, CHI 21 - GB 19, BUF 24 - DEN 20; 13 games still to play",
- "source": "CBS Sports pool grid recorded locally 2026-12-25 17:43 ET, with BUF @ DEN picks locked; BUF won 24-20, and season and week points include that final",
+ "status": "Week 17 live, 4 of 16 games final: HOU 17 - PHI 13, CHI 21 - GB 19, BUF 24 - DEN 20, SEA 20 - LAR 13; 12 games still to play",
+ "source": "CBS Sports pool grid recorded locally 2026-12-25 20:36 ET, with LAR @ SEA picks locked; SEA won 20-13, and season and week points include that final",
  "entrants": 45,
- "leader_points": 1452,
+ "leader_points": 1460,
  "erik": {
   "season_rank": 2,
-  "season_points": 1438,
-  "behind_first": 14,
-  "week_rank": 15,
-  "week_points": 30
+  "season_points": 1447,
+  "behind_first": 13,
+  "week_rank": 18,
+  "week_points": 39
  },
  "note": "Other entrant names are anonymized to initials for privacy.",
  "entries": [
@@ -18,409 +18,409 @@
    "season_rank": 1,
    "entry": "J.S.",
    "is_erik": false,
-   "season_points": 1452,
+   "season_points": 1460,
    "behind_first": 0,
-   "gap_vs_erik": 14,
-   "week_rank": 12,
-   "week_points": 32
+   "gap_vs_erik": 13,
+   "week_rank": 17,
+   "week_points": 40
   },
   {
    "season_rank": 2,
    "entry": "Erik",
    "is_erik": true,
-   "season_points": 1438,
-   "behind_first": 14,
+   "season_points": 1447,
+   "behind_first": 13,
    "gap_vs_erik": 0,
-   "week_rank": 15,
-   "week_points": 30
+   "week_rank": 18,
+   "week_points": 39
   },
   {
    "season_rank": 2,
-   "entry": "K.W.",
+   "entry": "M.M.",
    "is_erik": false,
-   "season_points": 1438,
-   "behind_first": 14,
+   "season_points": 1447,
+   "behind_first": 13,
    "gap_vs_erik": 0,
-   "week_rank": 20,
-   "week_points": 27
+   "week_rank": 1,
+   "week_points": 58
   },
   {
    "season_rank": 4,
-   "entry": "M.M.",
+   "entry": "K.W.",
    "is_erik": false,
-   "season_points": 1434,
-   "behind_first": 18,
-   "gap_vs_erik": -4,
-   "week_rank": 1,
-   "week_points": 45
+   "season_points": 1440,
+   "behind_first": 20,
+   "gap_vs_erik": -7,
+   "week_rank": 27,
+   "week_points": 29
   },
   {
    "season_rank": 5,
    "entry": "B.D.",
    "is_erik": false,
-   "season_points": 1426,
-   "behind_first": 26,
-   "gap_vs_erik": -12,
+   "season_points": 1439,
+   "behind_first": 21,
+   "gap_vs_erik": -8,
    "week_rank": 1,
-   "week_points": 45
+   "week_points": 58
   },
   {
    "season_rank": 6,
    "entry": "C.K.",
    "is_erik": false,
-   "season_points": 1422,
-   "behind_first": 30,
-   "gap_vs_erik": -16,
-   "week_rank": 9,
-   "week_points": 34
+   "season_points": 1433,
+   "behind_first": 27,
+   "gap_vs_erik": -14,
+   "week_rank": 7,
+   "week_points": 45
   },
   {
    "season_rank": 7,
    "entry": "J.C.",
    "is_erik": false,
-   "season_points": 1420,
-   "behind_first": 32,
-   "gap_vs_erik": -18,
-   "week_rank": 32,
-   "week_points": 17
+   "season_points": 1425,
+   "behind_first": 35,
+   "gap_vs_erik": -22,
+   "week_rank": 35,
+   "week_points": 22
   },
   {
    "season_rank": 8,
-   "entry": "J.W.",
+   "entry": "J.O.",
    "is_erik": false,
-   "season_points": 1410,
-   "behind_first": 42,
+   "season_points": 1419,
+   "behind_first": 41,
    "gap_vs_erik": -28,
-   "week_rank": 23,
-   "week_points": 25
+   "week_rank": 11,
+   "week_points": 43
   },
   {
    "season_rank": 9,
-   "entry": "J.O.",
+   "entry": "T.M.",
    "is_erik": false,
-   "season_points": 1406,
-   "behind_first": 46,
-   "gap_vs_erik": -32,
-   "week_rank": 15,
-   "week_points": 30
+   "season_points": 1416,
+   "behind_first": 44,
+   "gap_vs_erik": -31,
+   "week_rank": 6,
+   "week_points": 47
   },
   {
    "season_rank": 10,
-   "entry": "T.M.",
+   "entry": "A.M.",
    "is_erik": false,
-   "season_points": 1402,
-   "behind_first": 50,
+   "season_points": 1411,
+   "behind_first": 49,
    "gap_vs_erik": -36,
-   "week_rank": 11,
-   "week_points": 33
+   "week_rank": 30,
+   "week_points": 27
+  },
+  {
+   "season_rank": 11,
+   "entry": "J.W.",
+   "is_erik": false,
+   "season_points": 1410,
+   "behind_first": 50,
+   "gap_vs_erik": -37,
+   "week_rank": 33,
+   "week_points": 25
   },
   {
    "season_rank": 11,
    "entry": "M.C. #1",
    "is_erik": false,
-   "season_points": 1401,
-   "behind_first": 51,
+   "season_points": 1410,
+   "behind_first": 50,
    "gap_vs_erik": -37,
-   "week_rank": 9,
-   "week_points": 34
+   "week_rank": 11,
+   "week_points": 43
   },
   {
    "season_rank": 11,
    "entry": "C.C. #1",
    "is_erik": false,
-   "season_points": 1401,
-   "behind_first": 51,
+   "season_points": 1410,
+   "behind_first": 50,
    "gap_vs_erik": -37,
    "week_rank": 23,
-   "week_points": 25
-  },
-  {
-   "season_rank": 13,
-   "entry": "A.M.",
-   "is_erik": false,
-   "season_points": 1398,
-   "behind_first": 54,
-   "gap_vs_erik": -40,
-   "week_rank": 36,
-   "week_points": 14
+   "week_points": 34
   },
   {
    "season_rank": 14,
    "entry": "K.S.",
    "is_erik": false,
-   "season_points": 1388,
-   "behind_first": 64,
-   "gap_vs_erik": -50,
-   "week_rank": 7,
-   "week_points": 37
+   "season_points": 1401,
+   "behind_first": 59,
+   "gap_vs_erik": -46,
+   "week_rank": 4,
+   "week_points": 50
   },
   {
    "season_rank": 15,
-   "entry": "D.B.",
-   "is_erik": false,
-   "season_points": 1382,
-   "behind_first": 70,
-   "gap_vs_erik": -56,
-   "week_rank": 40,
-   "week_points": 7
-  },
-  {
-   "season_rank": 16,
    "entry": "R.D.",
    "is_erik": false,
-   "season_points": 1380,
-   "behind_first": 72,
-   "gap_vs_erik": -58,
+   "season_points": 1393,
+   "behind_first": 67,
+   "gap_vs_erik": -54,
    "week_rank": 1,
-   "week_points": 45
+   "week_points": 58
   },
   {
-   "season_rank": 16,
-   "entry": "D.M.",
-   "is_erik": false,
-   "season_points": 1380,
-   "behind_first": 72,
-   "gap_vs_erik": -58,
-   "week_rank": 12,
-   "week_points": 32
-  },
-  {
-   "season_rank": 16,
+   "season_rank": 15,
    "entry": "M.N.",
    "is_erik": false,
-   "season_points": 1380,
-   "behind_first": 72,
-   "gap_vs_erik": -58,
-   "week_rank": 36,
-   "week_points": 14
+   "season_points": 1393,
+   "behind_first": 67,
+   "gap_vs_erik": -54,
+   "week_rank": 30,
+   "week_points": 27
+  },
+  {
+   "season_rank": 17,
+   "entry": "D.B.",
+   "is_erik": false,
+   "season_points": 1391,
+   "behind_first": 69,
+   "gap_vs_erik": -56,
+   "week_rank": 39,
+   "week_points": 16
+  },
+  {
+   "season_rank": 17,
+   "entry": "D.M.",
+   "is_erik": false,
+   "season_points": 1391,
+   "behind_first": 69,
+   "gap_vs_erik": -56,
+   "week_rank": 11,
+   "week_points": 43
   },
   {
    "season_rank": 19,
    "entry": "G.R.",
    "is_erik": false,
-   "season_points": 1371,
-   "behind_first": 81,
+   "season_points": 1380,
+   "behind_first": 80,
    "gap_vs_erik": -67,
    "week_rank": 29,
-   "week_points": 19
+   "week_points": 28
   },
   {
    "season_rank": 20,
    "entry": "J.M.",
    "is_erik": false,
-   "season_points": 1365,
-   "behind_first": 87,
-   "gap_vs_erik": -73,
-   "week_rank": 28,
-   "week_points": 21
+   "season_points": 1368,
+   "behind_first": 92,
+   "gap_vs_erik": -79,
+   "week_rank": 34,
+   "week_points": 24
   },
   {
-   "season_rank": 21,
+   "season_rank": 20,
    "entry": "T.S.",
    "is_erik": false,
-   "season_points": 1361,
-   "behind_first": 91,
-   "gap_vs_erik": -77,
-   "week_rank": 39,
-   "week_points": 11
+   "season_points": 1368,
+   "behind_first": 92,
+   "gap_vs_erik": -79,
+   "week_rank": 37,
+   "week_points": 18
   },
   {
-   "season_rank": 22,
+   "season_rank": 20,
    "entry": "G.H.",
    "is_erik": false,
-   "season_points": 1355,
-   "behind_first": 97,
-   "gap_vs_erik": -83,
-   "week_rank": 14,
-   "week_points": 31
+   "season_points": 1368,
+   "behind_first": 92,
+   "gap_vs_erik": -79,
+   "week_rank": 9,
+   "week_points": 44
   },
   {
    "season_rank": 23,
    "entry": "E.L.",
    "is_erik": false,
-   "season_points": 1349,
-   "behind_first": 103,
-   "gap_vs_erik": -89,
-   "week_rank": 15,
-   "week_points": 30
+   "season_points": 1362,
+   "behind_first": 98,
+   "gap_vs_erik": -85,
+   "week_rank": 11,
+   "week_points": 43
   },
   {
    "season_rank": 24,
-   "entry": "K.M.",
+   "entry": "L.Z.",
    "is_erik": false,
-   "season_points": 1344,
+   "season_points": 1352,
    "behind_first": 108,
-   "gap_vs_erik": -94,
-   "week_rank": 38,
-   "week_points": 13
+   "gap_vs_erik": -95,
+   "week_rank": 16,
+   "week_points": 41
   },
   {
    "season_rank": 25,
    "entry": "R.L.",
    "is_erik": false,
-   "season_points": 1341,
-   "behind_first": 111,
-   "gap_vs_erik": -97,
-   "week_rank": 23,
-   "week_points": 25
+   "season_points": 1346,
+   "behind_first": 114,
+   "gap_vs_erik": -101,
+   "week_rank": 25,
+   "week_points": 30
   },
   {
-   "season_rank": 26,
+   "season_rank": 25,
+   "entry": "S.M.",
+   "is_erik": false,
+   "season_points": 1346,
+   "behind_first": 114,
+   "gap_vs_erik": -101,
+   "week_rank": 21,
+   "week_points": 36
+  },
+  {
+   "season_rank": 27,
+   "entry": "K.M.",
+   "is_erik": false,
+   "season_points": 1344,
+   "behind_first": 116,
+   "gap_vs_erik": -103,
+   "week_rank": 40,
+   "week_points": 13
+  },
+  {
+   "season_rank": 28,
    "entry": "J.G. #1",
    "is_erik": false,
    "season_points": 1340,
-   "behind_first": 112,
-   "gap_vs_erik": -98,
+   "behind_first": 120,
+   "gap_vs_erik": -107,
    "week_rank": 41,
    "week_points": 0
   },
   {
-   "season_rank": 27,
-   "entry": "L.Z.",
-   "is_erik": false,
-   "season_points": 1338,
-   "behind_first": 114,
-   "gap_vs_erik": -100,
-   "week_rank": 20,
-   "week_points": 27
-  },
-  {
-   "season_rank": 28,
-   "entry": "S.M.",
-   "is_erik": false,
-   "season_points": 1334,
-   "behind_first": 118,
-   "gap_vs_erik": -104,
-   "week_rank": 26,
-   "week_points": 24
-  },
-  {
    "season_rank": 29,
-   "entry": "D.D.",
+   "entry": "A.L.",
    "is_erik": false,
-   "season_points": 1328,
-   "behind_first": 124,
-   "gap_vs_erik": -110,
-   "week_rank": 5,
-   "week_points": 44
+   "season_points": 1333,
+   "behind_first": 127,
+   "gap_vs_erik": -114,
+   "week_rank": 22,
+   "week_points": 35
   },
   {
    "season_rank": 30,
-   "entry": "A.L.",
+   "entry": "D.D.",
    "is_erik": false,
-   "season_points": 1326,
-   "behind_first": 126,
-   "gap_vs_erik": -112,
-   "week_rank": 19,
-   "week_points": 28
+   "season_points": 1328,
+   "behind_first": 132,
+   "gap_vs_erik": -119,
+   "week_rank": 9,
+   "week_points": 44
   },
   {
    "season_rank": 31,
    "entry": "T.T.",
    "is_erik": false,
-   "season_points": 1296,
-   "behind_first": 156,
-   "gap_vs_erik": -142,
-   "week_rank": 33,
-   "week_points": 16
+   "season_points": 1311,
+   "behind_first": 149,
+   "gap_vs_erik": -136,
+   "week_rank": 24,
+   "week_points": 31
   },
   {
    "season_rank": 32,
    "entry": "R.R.",
    "is_erik": false,
-   "season_points": 1290,
-   "behind_first": 162,
-   "gap_vs_erik": -148,
-   "week_rank": 15,
-   "week_points": 30
+   "season_points": 1303,
+   "behind_first": 157,
+   "gap_vs_erik": -144,
+   "week_rank": 11,
+   "week_points": 43
   },
   {
    "season_rank": 33,
    "entry": "L.H.",
    "is_erik": false,
-   "season_points": 1278,
-   "behind_first": 174,
-   "gap_vs_erik": -160,
-   "week_rank": 30,
-   "week_points": 18
+   "season_points": 1289,
+   "behind_first": 171,
+   "gap_vs_erik": -158,
+   "week_rank": 27,
+   "week_points": 29
   },
   {
    "season_rank": 34,
-   "entry": "W.R.",
+   "entry": "L.V.",
    "is_erik": false,
-   "season_points": 1262,
-   "behind_first": 190,
+   "season_points": 1271,
+   "behind_first": 189,
    "gap_vs_erik": -176,
-   "week_rank": 27,
-   "week_points": 22
+   "week_rank": 30,
+   "week_points": 27
   },
   {
    "season_rank": 35,
-   "entry": "J.G. #2",
+   "entry": "W.R.",
    "is_erik": false,
-   "season_points": 1260,
-   "behind_first": 192,
-   "gap_vs_erik": -178,
-   "week_rank": 41,
-   "week_points": 0
+   "season_points": 1262,
+   "behind_first": 198,
+   "gap_vs_erik": -185,
+   "week_rank": 35,
+   "week_points": 22
   },
   {
    "season_rank": 36,
-   "entry": "L.V.",
+   "entry": "J.G. #2",
    "is_erik": false,
-   "season_points": 1259,
-   "behind_first": 193,
-   "gap_vs_erik": -179,
-   "week_rank": 35,
-   "week_points": 15
+   "season_points": 1260,
+   "behind_first": 200,
+   "gap_vs_erik": -187,
+   "week_rank": 41,
+   "week_points": 0
   },
   {
    "season_rank": 37,
    "entry": "M.C. #2",
    "is_erik": false,
    "season_points": 1258,
-   "behind_first": 194,
-   "gap_vs_erik": -180,
-   "week_rank": 1,
+   "behind_first": 202,
+   "gap_vs_erik": -189,
+   "week_rank": 7,
    "week_points": 45
-  },
-  {
-   "season_rank": 38,
-   "entry": "M.C. #3",
-   "is_erik": false,
-   "season_points": 1234,
-   "behind_first": 218,
-   "gap_vs_erik": -204,
-   "week_rank": 20,
-   "week_points": 27
   },
   {
    "season_rank": 38,
    "entry": "C.C. #2",
    "is_erik": false,
-   "season_points": 1234,
-   "behind_first": 218,
-   "gap_vs_erik": -204,
-   "week_rank": 33,
-   "week_points": 16
+   "season_points": 1248,
+   "behind_first": 212,
+   "gap_vs_erik": -199,
+   "week_rank": 25,
+   "week_points": 30
+  },
+  {
+   "season_rank": 39,
+   "entry": "M.C. #3",
+   "is_erik": false,
+   "season_points": 1246,
+   "behind_first": 214,
+   "gap_vs_erik": -201,
+   "week_rank": 18,
+   "week_points": 39
   },
   {
    "season_rank": 40,
    "entry": "R.G.",
    "is_erik": false,
-   "season_points": 1165,
-   "behind_first": 287,
-   "gap_vs_erik": -273,
-   "week_rank": 6,
-   "week_points": 40
+   "season_points": 1175,
+   "behind_first": 285,
+   "gap_vs_erik": -272,
+   "week_rank": 4,
+   "week_points": 50
   },
   {
    "season_rank": 41,
    "entry": "M.C. #4",
    "is_erik": false,
    "season_points": 1107,
-   "behind_first": 345,
-   "gap_vs_erik": -331,
+   "behind_first": 353,
+   "gap_vs_erik": -340,
    "week_rank": 41,
    "week_points": 0
   },
@@ -429,28 +429,28 @@
    "entry": "J.D.",
    "is_erik": false,
    "season_points": 1105,
-   "behind_first": 347,
-   "gap_vs_erik": -333,
-   "week_rank": 30,
+   "behind_first": 355,
+   "gap_vs_erik": -342,
+   "week_rank": 37,
    "week_points": 18
   },
   {
    "season_rank": 43,
    "entry": "W.A.",
    "is_erik": false,
-   "season_points": 1011,
-   "behind_first": 441,
-   "gap_vs_erik": -427,
-   "week_rank": 7,
-   "week_points": 37
+   "season_points": 1013,
+   "behind_first": 447,
+   "gap_vs_erik": -434,
+   "week_rank": 18,
+   "week_points": 39
   },
   {
    "season_rank": 44,
    "entry": "M.L.",
    "is_erik": false,
    "season_points": 866,
-   "behind_first": 586,
-   "gap_vs_erik": -572,
+   "behind_first": 594,
+   "gap_vs_erik": -581,
    "week_rank": 41,
    "week_points": 0
   },
@@ -459,8 +459,8 @@
    "entry": "M.B.",
    "is_erik": false,
    "season_points": 403,
-   "behind_first": 1049,
-   "gap_vs_erik": -1035,
+   "behind_first": 1057,
+   "gap_vs_erik": -1044,
    "week_rank": 41,
    "week_points": 0
   }
