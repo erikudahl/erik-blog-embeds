@@ -2,7 +2,7 @@
  "weeks": [
   {
    "week": 16,
-   "asOf": "2026-12-27T01:42:21.000Z",
+   "asOf": "2026-12-27T04:39:21.000Z",
    "games": [
     {
      "away": "HOU",
@@ -38,6 +38,13 @@
      "winner": "CIN",
      "pick": "CIN",
      "weight": 15
+    },
+    {
+     "away": "WAS",
+     "home": "MIN",
+     "winner": "WAS",
+     "pick": "MIN",
+     "weight": 14
     }
    ]
   },

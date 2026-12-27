@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-27T01:42:21+00:00",
+ "generated": "2026-12-27T04:39:21+00:00",
  "engine": "sim/pino_sim.py",
  "season": {
   "totals": {
-   "finals": 229,
+   "finals": 230,
    "correct": 155,
-   "incorrect": 72,
+   "incorrect": 73,
    "ties": 2,
    "points": 1461,
-   "max_points": 2070,
-   "accuracy": 0.682819,
-   "capture_rate": 0.705797,
-   "record": "155-72-2",
+   "max_points": 2084,
+   "accuracy": 0.679825,
+   "capture_rate": 0.701056,
+   "record": "155-73-2",
    "weeks": 16
   },
   "by_weight": [
@@ -135,11 +135,11 @@
    {
     "weight": 14,
     "correct": 9,
-    "incorrect": 6,
+    "incorrect": 7,
     "ties": 0,
     "points": 126,
-    "decided": 15,
-    "accuracy": 0.6
+    "decided": 16,
+    "accuracy": 0.5625
    },
    {
     "weight": 15,
@@ -388,17 +388,17 @@
    },
    {
     "week": 16,
-    "asOf": "2026-12-27T01:42:21.000Z",
-    "finals": 5,
+    "asOf": "2026-12-27T04:39:21.000Z",
+    "finals": 6,
     "correct": 5,
-    "incorrect": 0,
+    "incorrect": 1,
     "ties": 0,
     "points": 54,
-    "max_points": 54,
-    "capture_rate": 1.0,
-    "accuracy": 1.0,
+    "max_points": 68,
+    "capture_rate": 0.794118,
+    "accuracy": 0.833333,
     "complete_week": false,
-    "cumulative_accuracy": 0.682819,
+    "cumulative_accuracy": 0.679825,
     "cumulative_points": 1461
    }
   ]
@@ -409,7 +409,7 @@
  },
  "market": {
   "week": 16,
-  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns). Remaining games captured 2026-12-25 ~08:05 ET. HOU @ PHI is final (HOU 17, PHI 13), GB @ CHI is final (CHI 21, GB 19), BUF @ DEN is final (BUF 24, DEN 20), LAR @ SEA is final (SEA 20, LAR 13), and CIN @ IND is final (CIN 41, IND 23); their listed lines are the pregame DraftKings and FanDuel prices captured before those games.",
+  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns). Remaining games captured 2026-12-25 ~08:05 ET. HOU @ PHI is final (HOU 17, PHI 13), GB @ CHI is final (CHI 21, GB 19), BUF @ DEN is final (BUF 24, DEN 20), LAR @ SEA is final (SEA 20, LAR 13), CIN @ IND is final (CIN 41, IND 23), and WAS @ MIN is final (WAS 17, MIN 10); their listed lines are the pregame DraftKings and FanDuel prices captured before those games.",
   "method": "Same-book pairs: each DraftKings and FanDuel pair is de-vigged proportionally, then the two books are averaged.",
   "games": [
    {
@@ -540,7 +540,7 @@
    {
     "away": "WAS",
     "home": "MIN",
-    "final": false,
+    "final": true,
     "dk": {
      "away": 265,
      "home": -328,
@@ -813,9 +813,8 @@
     "p_favorite": 0.703909
    }
   ],
-  "remaining_games": 11,
+  "remaining_games": 10,
   "open_weights": [
-   14,
    13,
    12,
    11,
@@ -827,7 +826,7 @@
    2,
    1
   ],
-  "market_baseline_expected_points_remaining": 54.82835,
+  "market_baseline_expected_points_remaining": 44.490274,
   "market_baseline_note": "Expected points of picking every market favourite with weights ranked by win probability. Not Erik's card."
  },
  "simulation": {
@@ -957,7 +956,7 @@
     "mc_95_half_width": 0.002336
    }
   },
-  "card_evaluated": "market baseline card for NFL Week 16 (not yet submitted or confirmed on CBS), evaluated before any Week 16 game; starting points are the final CBS season totals after NFL Week 15. This Monte Carlo table is that 2026-12-22 pregame run. A later exact-weights simulation on 2026-12-25 08:05 ET, after HOU 17 - PHI 13, is not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders. A later exact-weights simulation on 2026-12-25 13:35 ET, while GB @ CHI was in progress, is also not substituted here for the same reason. A later exact-weights simulation on 2026-12-25 17:43 ET, while BUF @ DEN was in progress, is also not substituted here for the same reason. A later exact-weights simulation on 2026-12-25 20:45 ET, while LAR @ SEA was in progress, is also not substituted here for the same reason. A later exact-weights simulation on 2026-12-26 15:09 ET, before the CIN @ IND lock, is also not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders.",
+  "card_evaluated": "market baseline card for NFL Week 16 (not yet submitted or confirmed on CBS), evaluated before any Week 16 game; starting points are the final CBS season totals after NFL Week 15. This Monte Carlo table is that 2026-12-22 pregame run. A later exact-weights simulation on 2026-12-25 08:05 ET, after HOU 17 - PHI 13, is not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders. A later exact-weights simulation on 2026-12-25 13:35 ET, while GB @ CHI was in progress, is also not substituted here for the same reason. A later exact-weights simulation on 2026-12-25 17:43 ET, while BUF @ DEN was in progress, is also not substituted here for the same reason. A later exact-weights simulation on 2026-12-25 20:45 ET, while LAR @ SEA was in progress, is also not substituted here for the same reason. A later exact-weights simulation on 2026-12-26 15:09 ET, before the CIN @ IND lock, is also not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders. A later exact-weights simulation on 2026-12-26 21:06 ET, while WAS @ MIN was in progress, is also not substituted here because it reports first-place share only and does not include the weekly-prize or expected-value fields this table renders.",
   "standings_input": "final CBS grid pasted by Erik, 2026-12-22 09:57 ET (45 entrants, final season totals after NFL Week 15; Erik 1,408, 3rd)",
   "prizes": {
    "entry_fee": 150,
