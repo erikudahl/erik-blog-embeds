@@ -2,7 +2,7 @@
  "weeks": [
   {
    "week": 16,
-   "asOf": "2026-12-27T04:39:21.000Z",
+   "asOf": "2026-12-27T21:41:07.000Z",
    "games": [
     {
      "away": "HOU",
@@ -45,6 +45,48 @@
      "winner": "WAS",
      "pick": "MIN",
      "weight": 14
+    },
+    {
+     "away": "TB",
+     "home": "ATL",
+     "winner": "TB",
+     "pick": "TB",
+     "weight": 7
+    },
+    {
+     "away": "LAC",
+     "home": "MIA",
+     "winner": "LAC",
+     "pick": "LAC",
+     "weight": 11
+    },
+    {
+     "away": "ARI",
+     "home": "NO",
+     "winner": "NO",
+     "pick": "NO",
+     "weight": 13
+    },
+    {
+     "away": "NE",
+     "home": "NYJ",
+     "winner": "NYJ",
+     "pick": "NYJ",
+     "weight": 1
+    },
+    {
+     "away": "CAR",
+     "home": "PIT",
+     "winner": "CAR",
+     "pick": "CAR",
+     "weight": 2
+    },
+    {
+     "away": "CLE",
+     "home": "BAL",
+     "winner": "BAL",
+     "pick": "BAL",
+     "weight": 5
     }
    ]
   },
