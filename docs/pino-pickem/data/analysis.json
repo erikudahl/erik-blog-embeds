@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-28T01:40:42+00:00",
+ "generated": "2026-12-28T04:40:03+00:00",
  "engine": "sim/pino_sim.py",
  "season": {
   "totals": {
-   "finals": 238,
-   "correct": 162,
+   "finals": 239,
+   "correct": 163,
    "incorrect": 74,
    "ties": 2,
-   "points": 1503,
-   "max_points": 2130,
-   "accuracy": 0.686441,
-   "capture_rate": 0.705634,
-   "record": "162-74-2",
+   "points": 1513,
+   "max_points": 2140,
+   "accuracy": 0.687764,
+   "capture_rate": 0.707009,
+   "record": "163-74-2",
    "weeks": 16
   },
   "by_weight": [
@@ -98,12 +98,12 @@
    },
    {
     "weight": 10,
-    "correct": 7,
+    "correct": 8,
     "incorrect": 7,
     "ties": 1,
-    "points": 70,
-    "decided": 14,
-    "accuracy": 0.5
+    "points": 80,
+    "decided": 15,
+    "accuracy": 0.533333
    },
    {
     "weight": 11,
@@ -388,18 +388,18 @@
    },
    {
     "week": 16,
-    "asOf": "2026-12-28T01:40:42.000Z",
-    "finals": 14,
-    "correct": 12,
+    "asOf": "2026-12-28T04:40:03.000Z",
+    "finals": 15,
+    "correct": 13,
     "incorrect": 2,
     "ties": 0,
-    "points": 96,
-    "max_points": 114,
-    "capture_rate": 0.842105,
-    "accuracy": 0.857143,
+    "points": 106,
+    "max_points": 124,
+    "capture_rate": 0.854839,
+    "accuracy": 0.866667,
     "complete_week": false,
-    "cumulative_accuracy": 0.686441,
-    "cumulative_points": 1503
+    "cumulative_accuracy": 0.687764,
+    "cumulative_points": 1513
    }
   ]
  },
@@ -409,7 +409,7 @@
  },
  "market": {
   "week": 16,
-  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns). Remaining games captured 2026-12-25 ~08:05 ET. HOU @ PHI is final (HOU 17, PHI 13), GB @ CHI is final (CHI 21, GB 19), BUF @ DEN is final (BUF 24, DEN 20), LAR @ SEA is final (SEA 20, LAR 13), CIN @ IND is final (CIN 41, IND 23), WAS @ MIN is final (WAS 17, MIN 10), TB @ ATL is final (TB 26, ATL 9), LAC @ MIA is final (LAC 22, MIA 20), ARI @ NO is final (NO 41, ARI 16), NE @ NYJ is final (NYJ 34, NE 0), CAR @ PIT is final (CAR 16, PIT 6), CLE @ BAL is final (BAL 23, CLE 20), TEN @ LV is final (LV 16, TEN 10), and SF @ KC is final (KC 20, SF 9); their listed lines are the pregame DraftKings and FanDuel prices captured before those games.",
+  "source": "VegasInsider NFL Week 16 odds https://www.vegasinsider.com/nfl/nfl-week-16-odds-2026/ (DraftKings and FanDuel columns). Remaining games captured 2026-12-25 ~08:05 ET. HOU @ PHI is final (HOU 17, PHI 13), GB @ CHI is final (CHI 21, GB 19), BUF @ DEN is final (BUF 24, DEN 20), LAR @ SEA is final (SEA 20, LAR 13), CIN @ IND is final (CIN 41, IND 23), WAS @ MIN is final (WAS 17, MIN 10), TB @ ATL is final (TB 26, ATL 9), LAC @ MIA is final (LAC 22, MIA 20), ARI @ NO is final (NO 41, ARI 16), NE @ NYJ is final (NYJ 34, NE 0), CAR @ PIT is final (CAR 16, PIT 6), CLE @ BAL is final (BAL 23, CLE 20), TEN @ LV is final (LV 16, TEN 10), SF @ KC is final (KC 20, SF 9), and JAX @ DAL is final (JAX 30, DAL 24); their listed lines are the pregame DraftKings and FanDuel prices captured before those games.",
   "method": "Same-book pairs: each DraftKings and FanDuel pair is de-vigged proportionally, then the two books are averaged.",
   "games": [
    {
@@ -765,7 +765,7 @@
    {
     "away": "JAX",
     "home": "DAL",
-    "final": false,
+    "final": true,
     "dk": {
      "away": -204,
      "home": 171,
@@ -813,14 +813,11 @@
     "p_favorite": 0.703909
    }
   ],
-  "remaining_games": 4,
+  "remaining_games": 1,
   "open_weights": [
-   12,
-   10,
-   4,
-   3
+   12
   ],
-  "market_baseline_expected_points_remaining": 19.163224,
+  "market_baseline_expected_points_remaining": 8.446908,
   "market_baseline_note": "Expected points of picking every market favourite with weights ranked by win probability. Not Erik's card."
  },
  "simulation": {
